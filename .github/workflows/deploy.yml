@@ -55,13 +55,6 @@ jobs:
       group: deploy-to-aliyun-oss-group
       cancel-in-progress: true
     steps:
-      - name: 安装ossutil
-        uses: yizhoumo/setup-ossutil@v2
-        with:
-          ossutil-version: '1.7.19'
-          endpoint: ${{ secrets.OSS_ENDPOINT }}
-          access-key-id: ${{ secrets.OSS_AK }}
-          access-key-secret: ${{ secrets.OSS_SK }}
       - name: 检出
         uses: actions/checkout@v6
         with:
@@ -74,15 +67,15 @@ jobs:
           ls -la
       - name: 上传
         run: |
+          curl https://gosspublic.alicdn.com/ossutil/install.sh | bash
           rm -rf oss-tmp
           mkdir -p oss-tmp
           tar zxf fit2cloudweb.tar.gz -C oss-tmp
-          ossutil cp -r -f --jobs=100 oss-tmp/ oss://www-fit2cloud-com/
+          ossutil cp -r -f --jobs=100 oss-tmp/ oss://www-fit2cloud-com/ -i ${{ secrets.OSS_AK }} -k ${{ secrets.OSS_SK }} -e ${{ secrets.OSS_ENDPOINT }}
           rm -rf oss-tmp
   refresh-aliyun-cdn-cache:
     runs-on: ubuntu-latest
     needs: [deploy-to-server, deploy-to-aliyun-oss]
-    # if: ${{ always() }}
     concurrency:
       group: refresh-aliyun-cdn-cache
       cancel-in-progress: true
@@ -104,3 +97,7 @@ jobs:
           aliyun dcdn RefreshDcdnObjectCaches \
             --ObjectPath "https://1panel.cn/" \
             --ObjectType Directory
+      - name: Clear Aliyun Credential
+        if: always()
+        run: |
+          rm -f ~/.aliyun/config.json
