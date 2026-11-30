@@ -67,7 +67,7 @@ jobs:
           ls -la
       - name: 上传
         run: |
-          curl https://gosspublic.alicdn.com/ossutil/install.sh | bash
+          curl https://gosspublic.alicdn.com/ossutil/install.sh | sudo bash
           rm -rf oss-tmp
           mkdir -p oss-tmp
           tar zxf fit2cloudweb.tar.gz -C oss-tmp
