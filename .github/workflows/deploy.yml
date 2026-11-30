@@ -73,6 +73,10 @@ jobs:
           tar zxf fit2cloudweb.tar.gz -C oss-tmp
           ossutil cp -r -f --jobs=100 oss-tmp/ oss://www-fit2cloud-com/ -i ${{ secrets.OSS_AK }} -k ${{ secrets.OSS_SK }} -e ${{ secrets.OSS_ENDPOINT }}
           rm -rf oss-tmp
+      - name: Clear Aliyun Credential
+        if: always()
+        run: |
+          rm -f ~/.ossutilconfig
   refresh-aliyun-cdn-cache:
     runs-on: ubuntu-latest
     needs: [deploy-to-server, deploy-to-aliyun-oss]
