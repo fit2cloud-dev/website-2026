@@ -678,3 +678,193 @@ header.fixed-top {
     }
 }
 
+
+/* ---------------------------------------------------------------
+   如何购买 · Hero 最新消息通知条
+   --------------------------------------------------------------- */
+/* 通知条插在标题与目录之间，收紧标题下方原有的 80px 间距 */
+.f2c-banner .banner-title.f2c-purchase-hero {
+    margin-bottom: 42px;
+}
+
+.f2c-purchase-notice {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    max-width: 880px;
+    margin: 0 auto 78px;
+    padding: 16px 18px 16px 16px;
+    overflow: hidden;
+    border: 1px solid rgba(0, 94, 235, 0.12);
+    border-radius: 16px;
+    background: linear-gradient(118deg, #ffffff 0%, #f8fbff 58%, #ecf4ff 100%);
+    box-shadow:
+        0 16px 38px -16px rgba(0, 44, 116, 0.22),
+        0 2px 6px rgba(0, 44, 116, 0.04);
+    text-decoration: none;
+    transition:
+        transform 0.28s ease,
+        border-color 0.28s ease,
+        box-shadow 0.28s ease;
+}
+
+/* 右侧柔光，呼应首页公告条 */
+.f2c-purchase-notice::after {
+    content: '';
+    position: absolute;
+    top: -70px;
+    right: -40px;
+    width: 210px;
+    height: 180px;
+    background: radial-gradient(circle, rgba(0, 94, 235, 0.12) 0%, rgba(0, 94, 235, 0) 70%);
+    pointer-events: none;
+}
+
+.f2c-purchase-notice:hover {
+    border-color: rgba(0, 94, 235, 0.26);
+    box-shadow:
+        0 22px 46px -16px rgba(0, 44, 116, 0.28),
+        0 2px 6px rgba(0, 44, 116, 0.05);
+    transform: translateY(-3px);
+}
+
+.f2c-purchase-notice__icon,
+.f2c-purchase-notice__body,
+.f2c-purchase-notice__cta {
+    position: relative;
+    z-index: 1;
+}
+
+.f2c-purchase-notice__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #0a6bff 0%, #0049c4 100%);
+    color: #fff;
+    font-size: 24px;
+    box-shadow: 0 10px 20px -8px rgba(0, 82, 208, 0.65);
+}
+
+.f2c-purchase-notice__body {
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+}
+
+.f2c-purchase-notice__tag {
+    display: inline-flex;
+    align-items: center;
+    flex: 0 0 auto;
+    height: 23px;
+    padding: 0 9px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #f5503f 0%, #ff7a45 100%);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    line-height: 1;
+    white-space: nowrap;
+    box-shadow: 0 3px 10px -2px rgba(245, 80, 63, 0.45);
+}
+
+.f2c-purchase-notice__title {
+    color: #0b1b33;
+    font-size: 15.5px;
+    font-weight: 600;
+    line-height: 1.5;
+    transition: color 0.24s ease;
+}
+
+.f2c-purchase-notice:hover .f2c-purchase-notice__title {
+    color: var(--f2c-1Panel);
+}
+
+.f2c-purchase-notice__cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    flex: 0 0 auto;
+    height: 38px;
+    padding: 0 15px;
+    border-radius: 10px;
+    background: var(--f2c-1Panel);
+    color: #fff;
+    font-size: 13.5px;
+    font-weight: 600;
+    white-space: nowrap;
+    box-shadow: 0 9px 20px -8px rgba(0, 94, 235, 0.7);
+    transition:
+        background-color 0.24s ease,
+        box-shadow 0.24s ease;
+}
+
+.f2c-purchase-notice__cta .mdi {
+    font-size: 16px;
+    transition: transform 0.24s ease;
+}
+
+.f2c-purchase-notice:hover .f2c-purchase-notice__cta {
+    background: #0a52cc;
+    box-shadow: 0 12px 24px -8px rgba(0, 94, 235, 0.8);
+}
+
+.f2c-purchase-notice:hover .f2c-purchase-notice__cta .mdi {
+    transform: translateX(3px);
+}
+
+@media (max-width: 991.98px) {
+    .f2c-banner .banner-title.f2c-purchase-hero {
+        margin-bottom: 32px;
+    }
+
+    .f2c-purchase-notice {
+        margin-bottom: 60px;
+    }
+
+    .f2c-purchase-notice__title {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .f2c-purchase-notice {
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 52px;
+        padding: 14px;
+        border-radius: 14px;
+    }
+
+    .f2c-purchase-notice__icon {
+        width: 42px;
+        height: 42px;
+        border-radius: 12px;
+        font-size: 21px;
+    }
+
+    .f2c-purchase-notice__body {
+        flex: 1 1 calc(100% - 54px);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 7px;
+    }
+
+    .f2c-purchase-notice__title {
+        font-size: 14.5px;
+        line-height: 1.45;
+    }
+
+    .f2c-purchase-notice__cta {
+        flex: 1 1 100%;
+        height: 40px;
+    }
+}
