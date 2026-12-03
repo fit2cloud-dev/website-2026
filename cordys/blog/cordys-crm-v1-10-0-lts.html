@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>里程碑丨Cordys AI CRM系统发布首个LTS版本 - Cordys CRM 产品动态</title>
+    <meta name="description"
+          content="2026年12月3日，Cordys AI CRM系统发布v1.10.0 LTS版本，这是Cordys CRM开源项目创立后发布的首个长期支持（Long Term Support）版本。“跟进”升级为独立一级模块，消息通知支持自定义配置，自定义表单+Webhook对接ERP系统。" />
+    <meta name="keywords"
+          content="Cordys CRM LTS,v1.10.0 LTS,长期支持版本,跟进模块,消息通知,自定义表单,Webhook,ERP对接,L2C,AI CRM,开源 CRM" />
+    <meta name="author" content="FIT2CLOUD 飞致云" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="theme-color" content="#02a6ab" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="icon" href="../images/favicon.png" />
+    <link rel="apple-touch-icon" href="../images/favicon.png" />
+    <link rel="canonical" href="https://cordys.cn/blog/cordys-crm-v1-10-0-lts.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://cordys.cn/blog/cordys-crm-v1-10-0-lts.html" />
+    <link rel="alternate" hreflang="x-default" href="https://cordys.cn/blog/cordys-crm-v1-10-0-lts.html" />
+    <link rel="dns-prefetch" href="//www.googletagmanager.com" />
+    <link rel="dns-prefetch" href="//www.google-analytics.com" />
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
+          rel="stylesheet" />
+    <link rel="stylesheet" href="../css/styles.css?v=2" />
+    <link href="../css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <meta property="og:site_name" content="Cordys CRM" />
+    <meta property="og:title" content="里程碑丨Cordys AI CRM系统发布首个LTS版本" />
+    <meta property="og:description"
+          content="2026年12月3日，Cordys AI CRM系统发布v1.10.0 LTS版本，这是Cordys CRM开源项目创立后发布的首个长期支持（Long Term Support）版本。“跟进”升级为独立一级模块，消息通知支持自定义配置，自定义表单+Webhook对接ERP系统。" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://cordys.cn/blog/cordys-crm-v1-10-0-lts.html" />
+    <meta property="og:image" content="https://cordys.cn/images/blog/cordys-lts-cover.jpg" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="545" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:alt" content="里程碑丨Cordys AI CRM系统发布首个LTS版本" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:updated_time" content="2026-12-03" />
+    <meta property="article:published_time" content="2026-12-03" />
+    <meta property="article:modified_time" content="2026-12-03" />
+    <meta property="article:section" content="Cordys CRM 产品动态" />
+    <meta property="article:author" content="FIT2CLOUD 飞致云" />
+    <meta property="article:tag" content="Cordys CRM LTS" />
+    <meta property="article:tag" content="v1.10.0 LTS" />
+    <meta property="article:tag" content="长期支持版本" />
+    <meta property="article:tag" content="跟进模块" />
+    <meta property="article:tag" content="消息通知" />
+    <meta property="article:tag" content="自定义表单" />
+    <meta property="article:tag" content="Webhook" />
+    <meta property="article:tag" content="ERP 对接" />
+    <meta property="article:tag" content="L2C" />
+    <meta property="article:tag" content="AI CRM" />
+    <meta property="article:tag" content="开源 CRM" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="里程碑丨Cordys AI CRM系统发布首个LTS版本" />
+    <meta name="twitter:description"
+          content="2026年12月3日，Cordys AI CRM系统发布v1.10.0 LTS版本，这是Cordys CRM开源项目创立后发布的首个长期支持（Long Term Support）版本。“跟进”升级为独立一级模块，消息通知支持自定义配置，自定义表单+Webhook对接ERP系统。" />
+    <meta name="twitter:image" content="https://cordys.cn/images/blog/cordys-lts-cover.jpg" />
+    <meta name="twitter:image:alt" content="里程碑丨Cordys AI CRM系统发布首个LTS版本" />
+    <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@graph": [
+                    {
+                        "@type": "Organization",
+                        "@id": "https://fit2cloud.com/#organization",
+                        "name": "FIT2CLOUD 飞致云",
+                        "url": "https://fit2cloud.com/",
+                        "logo": { "@type": "ImageObject", "url": "https://fit2cloud.com/images/logo/logo-dark-FIT2CLOUD.svg" },
+                        "alternateName": "飞致云"
+                    },
+                    {
+                        "@type": "WebSite",
+                        "@id": "https://cordys.cn/#website",
+                        "url": "https://cordys.cn/",
+                        "name": "Cordys CRM",
+                        "inLanguage": "zh-CN",
+                        "publisher": { "@id": "https://fit2cloud.com/#organization" },
+                        "alternateName": "CordysCRM",
+                        "potentialAction": { "@type": "ReadAction", "target": ["https://cordys.cn/", "https://cordys.cn/blog.html", "https://docs.fit2cloud.com/cordys/"] }
+                    },
+                    {
+                        "@type": "BreadcrumbList",
+                        "@id": "https://cordys.cn/blog/cordys-crm-v1-10-0-lts.html#breadcrumb",
+                        "itemListElement": [
+                            { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://cordys.cn/" },
+                            { "@type": "ListItem", "position": 2, "name": "产品动态", "item": "https://cordys.cn/blog.html" },
+                            { "@type": "ListItem", "position": 3, "name": "里程碑丨Cordys AI CRM系统发布首个LTS版本", "item": "https://cordys.cn/blog/cordys-crm-v1-10-0-lts.html" }
+                        ]
+                    },
+                    {
+                        "@type": "BlogPosting",
+                        "@id": "https://cordys.cn/blog/cordys-crm-v1-10-0-lts.html#article",
+                        "mainEntityOfPage": { "@type": "WebPage", "@id": "https://cordys.cn/blog/cordys-crm-v1-10-0-lts.html" },
+                        "headline": "里程碑丨Cordys AI CRM系统发布首个LTS版本",
+                        "description": "2026年12月3日，Cordys AI CRM系统发布v1.10.0 LTS版本，这是Cordys CRM开源项目创立后发布的首个长期支持（Long Term Support）版本。",
+                        "image": [
+                            { "@type": "ImageObject", "url": "https://cordys.cn/images/blog/cordys-lts-cover.jpg", "width": 1280, "height": 545 },
+                            { "@type": "ImageObject", "url": "https://cordys.cn/images/blog/cordys-49.jpg" },
+                            { "@type": "ImageObject", "url": "https://cordys.cn/images/blog/cordys-50.jpg" },
+                            { "@type": "ImageObject", "url": "https://cordys.cn/images/blog/cordys-51.jpg" },
+                            { "@type": "ImageObject", "url": "https://cordys.cn/images/blog/cordys-52.jpg" },
+                            { "@type": "ImageObject", "url": "https://cordys.cn/images/blog/cordys-53.jpg" },
+                            { "@type": "ImageObject", "url": "https://cordys.cn/images/blog/cordys-54.jpg" },
+                            { "@type": "ImageObject", "url": "https://cordys.cn/images/blog/cordys-55.jpg" },
+                            { "@type": "ImageObject", "url": "https://cordys.cn/images/blog/cordys-56.jpg" }
+                        ],
+                        "datePublished": "2026-12-03",
+                        "dateModified": "2026-12-03",
+                        "author": { "@type": "Organization", "name": "FIT2CLOUD 飞致云", "url": "https://fit2cloud.com/" },
+                        "publisher": { "@id": "https://fit2cloud.com/#organization" },
+                        "inLanguage": "zh-CN",
+                        "articleSection": "Cordys CRM 产品动态",
+                        "keywords": ["Cordys CRM LTS", "v1.10.0 LTS", "长期支持版本", "跟进模块", "消息通知", "自定义表单", "Webhook", "ERP 对接", "L2C", "AI CRM", "开源 CRM"],
+                        "isPartOf": { "@id": "https://cordys.cn/blog.html#webpage" },
+                        "wordCount": 2600
+                    }
+                ]
+            }
+        </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3TWT2BFLFM"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-3TWT2BFLFM');
+    </script>
+</head>
+
+<body>
+    <div class="top-bar" id="top-bar">
+        <div class="top-bar-container">
+            <div class="top-bar-left">
+                <a href="https://www.fit2cloud.com/" class="top-bar-brand">
+                    <img src="../images/logo-light-FIT2CLOUD.svg" alt="FIT2CLOUD 飞致云 Logo"
+                         style="height: 20px; width: auto" />
+                </a>
+            </div>
+            <div class="top-bar-right">
+                <div class="top-bar-dropdown" id="topBarDropdown">
+                    <button class="top-bar-dropdown-btn" id="dropdownBtn">飞致云旗下开源产品 <span
+                              class="dropdown-arrow">▼</span></button>
+                    <div class="top-bar-dropdown-content" id="dropdownContent">
+                        <a href="https://1panel.cn" class="top-bar-dropdown-item"><span
+                                  class="top-bar-dropdown-item__name">1Panel 面板</span><span
+                                  class="top-bar-dropdown-item__desc">现代化、开源的 Linux 面板</span></a>
+                        <a href="https://1panel.cn/ai-gateway.html" class="top-bar-dropdown-item"><span
+                                  class="top-bar-dropdown-item__name">1Panel AI 网关</span><span
+                                  class="top-bar-dropdown-item__desc">AI 统一接入与治理平台</span></a>
+                        <a href="https://www.jumpserver.org/" class="top-bar-dropdown-item"><span
+                                  class="top-bar-dropdown-item__name">JumpServer</span><span
+                                  class="top-bar-dropdown-item__desc">广受欢迎的开源堡垒机</span></a>
+                        <a href="https://maxkb.cn/" class="top-bar-dropdown-item"><span
+                                  class="top-bar-dropdown-item__name">MaxKB</span><span
+                                  class="top-bar-dropdown-item__desc">强大易用的企业级智能体平台</span></a>
+                        <a href="https://dataease.cn/" class="top-bar-dropdown-item"><span
+                                  class="top-bar-dropdown-item__name">DataEase</span><span
+                                  class="top-bar-dropdown-item__desc">人人可用的开源 BI 工具</span></a>
+                        <a href="https://sqlbot.org/" class="top-bar-dropdown-item"><span
+                                  class="top-bar-dropdown-item__name">SQLBot</span><span
+                                  class="top-bar-dropdown-item__desc">基于大模型的开源智能问数系统</span></a>
+                        <a href="https://metersphere.io/" class="top-bar-dropdown-item"><span
+                                  class="top-bar-dropdown-item__name">MeterSphere</span><span
+                                  class="top-bar-dropdown-item__desc">新一代的开源持续测试工具</span></a>
+                        <a href="https://halo.run/" class="top-bar-dropdown-item"><span
+                                  class="top-bar-dropdown-item__name">Halo</span><span
+                                  class="top-bar-dropdown-item__desc">强大易用的开源建站工具</span></a>
+                        <a href="https://cordys.cn/" class="top-bar-dropdown-item"><span
+                                  class="top-bar-dropdown-item__name">Cordys</span><span
+                                  class="top-bar-dropdown-item__desc">新一代的开源 AI CRM 系统</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="nav__brand">
+                    <a href="../index.html" class="nav__logo">
+                        <img src="../images/favicon.png" alt="Cordys CRM Logo"
+                             style="height: 48px; margin-right: 0.5em" />
+                        <span class="logo__text">Cordys CRM</span>
+                    </a>
+                </div>
+                <div class="nav__center">
+                    <a href="../index.html" class="nav__link">首页</a>
+                    <a href="../pricing.html" class="nav__link">价格</a>
+                    <div class="nav__dropdown" id="helpDropdown">
+                        <button class="nav__dropdown-btn" id="helpDropdownBtn" aria-expanded="false">帮助与支持 <span
+                                  class="dropdown-arrow">▼</span></button>
+                        <div class="nav__dropdown-content" id="helpDropdownContent">
+                            <a href="https://docs.fit2cloud.com/cordys/" target="_blank" class="nav__dropdown-item"
+                               rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                     viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                                </svg><span>在线文档</span></a>
+                            <a href="https://cordys.cn/docs/trial/" target="_blank" class="nav__dropdown-item"
+                               rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                     viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                                    <line x1="8" y1="21" x2="16" y2="21" />
+                                    <line x1="12" y1="17" x2="12" y2="21" />
+                                </svg><span>在线体验</span></a>
+                            <a href="../blog.html" class="nav__dropdown-item"><svg xmlns="http://www.w3.org/2000/svg"
+                                     width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M4 11a9 9 0 0 1 9 9" />
+                                    <path d="M4 4a16 16 0 0 1 16 16" />
+                                    <circle cx="5" cy="19" r="1" />
+                                </svg><span>产品动态</span></a>
+                            <a href="https://bbs.fit2cloud.com/c/crm/4" target="_blank" class="nav__dropdown-item"
+                               rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                     viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                                </svg><span>用户论坛</span></a>
+                            <a href="https://edu.fit2cloud.com/p/t_pc/goods_pc_detail/goods_detail/SPU_SRV_7582709936406lsgVeais91"
+                               target="_blank" class="nav__dropdown-item" rel="noopener noreferrer"><svg
+                                     xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                     fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                     stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                                    <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                                </svg><span>企业培训</span></a>
+                        </div>
+                    </div>
+                    <a href="#contact" class="nav__link">联系我们</a>
+                </div>
+                <div class="nav__right">
+                    <a href="https://github.com/1Panel-dev/CordysCRM" target="_blank"
+                       class="nav__button nav__button--outline" rel="noopener noreferrer">代码仓库</a>
+                    <a href="https://community.fit2cloud.com/#/products/cordys-crm/downloads" target="_blank"
+                       class="nav__button nav__button--primary" rel="noopener noreferrer"><svg width="20" height="20"
+                             viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                             stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                            <polyline points="7 10 12 15 17 10" />
+                            <line x1="12" y1="15" x2="12" y2="3" />
+                        </svg>免费下载</a>
+                </div>
+                <div class="nav__toggle" id="nav-toggle" aria-label="展开导航" role="button" tabindex="0">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <main class="article-page">
+        <article class="container article-shell">
+            <a href="../blog.html" class="article-breadcrumb">产品动态</a>
+            <h1 class="article-title">里程碑丨Cordys AI CRM系统发布首个LTS版本</h1>
+            <p class="article-summary">2026年12月3日，Cordys AI CRM系统发布v1.10.0 LTS版本，这是Cordys CRM开源项目创立后发布的首个长期支持（Long Term Support）版本。</p>
+            <div class="article-meta"><time datetime="2026-12-03">2026年12月03日</time></div>
+            <img src="../images/blog/cordys-lts-cover.jpg" alt="里程碑丨Cordys AI CRM系统发布首个LTS版本"
+                 class="article-cover" />
+            <div class="article-content">
+                <p>2026年12月3日，Cordys AI CRM系统发布v1.10.0 LTS版本，这也是Cordys CRM开源项目创立后发布的首个长期支持（Long Term Support）版本。Cordys开源项目组将对这一版本提供长期支持，定期进行小版本迭代，并且持续进行问题修复。</p>
+
+                <p>新增功能方面，在Cordys CRM v1.10.0 LTS版本中，“跟进”升级为独立的一级模块，覆盖从计划到记录的完整销售过程管理；消息通知功能开放企业级自定义配置，实现多渠道、条件化、可编排的业务消息触达；从这一版本起，Cordys CRM支持通过自定义表单承接分散的业务数据，并且通过Webhook与ERP系统对接。</p>
+
+                <p>Cordys CRM（github.com/1Panel-dev/CordysCRM）是新一代的开源AI CRM系统，是集<strong>信息化</strong>、<strong>数字化</strong>、<strong>智能化</strong>于一体的客户关系管理系统。Cordys（/ˈkɔːrdɪs/）一词由“Cord”（连接之绳）与“System”（系统）融合而成，寓意为“关系的纽带系统”，它诠释了CRM的本质：连接客户，缔造长期价值。</p>
+
+                <h2>一、Cordys CRM项目发展历程</h2>
+
+                <p>Cordys CRM开源代码仓库于2025年8月创建，并于2025年11月正式代码开源。截至2026年12月，Cordys CRM项目已发布了40个版本，累计安装部署次数超过39万次。</p>
+
+                <figure>
+                    <img src="../images/blog/cordys-49.jpg" alt="Cordys CRM的功能架构图" loading="lazy"
+                         decoding="async" />
+                </figure>
+                <p class="article-caption">图1 Cordys CRM的功能架构图</p>
+
+                <p><strong>■ 信息化：链路与流程完整覆盖L2C闭环</strong></p>
+
+                <p>Cordys CRM从线索、客户、商机、公海、线索池等基础管理模块起步，逐步扩展至合同、回款、报价、发票等核心业务功能，突破传统CRM系统“仅管理至签单”的边界，打造出完整的L2C（Lead to Cash，线索到回款）闭环管理链路。</p>
+
+                <figure>
+                    <img src="../images/blog/cordys-50.jpg" alt="Cordys CRM完整覆盖L2C销售闭环" loading="lazy"
+                         decoding="async" />
+                </figure>
+                <p class="article-caption">图2 Cordys CRM完整覆盖L2C销售闭环</p>
+
+                <p>Cordys CRM以低代码为产品底座，通过强大的自定义能力重塑业务流转。在流程方面，系统提供灵活的自定义审批流与待办中心，支持企业自主配置报价、合同、订单及发票的审批路径。在数据方面，自定义表单不仅是信息载体，更可作为核心数据源供各业务模块调用。结合移动端闭环审批、全链路留痕及严格的表单规则校验，Cordys CRM实现了从“数据记录工具”到“业务管理系统”的跨越。</p>
+
+                <p>Cordys CRM致力于帮助企业先完成业务动作的线上归集，再实现管理规则的线上固化，最终构建出承载自身管理规范的销售经营体系。</p>
+
+                <p><strong>■ 数字化：销售数据可视化与自助式分析</strong></p>
+
+                <p>Cordys CRM深度融合了DataEase BI分析引擎，实现销售数据可视化呈现，同时系统支持自助探索与实时洞察，有效驱动精准决策与业绩增长。</p>
+
+                <figure>
+                    <img src="../images/blog/cordys-51.jpg" alt="Cordys CRM对接DataEase仪表板" loading="lazy"
+                         decoding="async" />
+                </figure>
+                <p class="article-caption">图3 Cordys CRM对接DataEase仪表板</p>
+
+                <p><strong>■ 智能化：AI全面赋能CRM</strong></p>
+
+                <p>作为新一代的开源AI CRM系统，Cordys CRM重新定义了AI与CRM的融合范式：不是让AI被动地“看懂”CRM，而是让AI在CRM的规则边界内主动执行业务，真正深入销售的每一个环节。</p>
+
+                <p>Cordys CRM系统全面开放MCP Server，基于标准协议安全输出CRM能力，并将控制力延伸至自定义表单、跟进记录等复杂场景。同时，内置Agent Harness架构，开源并持续迭代Cordys CRM Skills技能包。用户可在WorkBuddy等办公智能体中灵活调用专属CRM技能，通过自然语言指令遵循权限完成线索查重、商机创建、合同查询、销售预测等操作，让AI切实赋能CRM运营。</p>
+
+                <figure>
+                    <img src="../images/blog/cordys-52.jpg" alt="Cordys CRM首页及CORDYS AI智能体对话窗口" loading="lazy"
+                         decoding="async" />
+                </figure>
+                <p class="article-caption">图4 Cordys CRM首页及CORDYS AI智能体对话窗口</p>
+
+                <h2>二、Cordys CRM v1.10.0 LTS版本新增功能</h2>
+
+                <h3>1. “跟进”功能独立为一级模块</h3>
+
+                <p>此前，Cordys CRM的“跟进”功能散落在线索、客户、商机的详情页内，是记录动作的附属入口。在v1.10.0 LTS版本中，Cordys CRM将“跟进”升级为独立的一级菜单，跟进记录与跟进计划各自拥有独立的列表视图与生命周期管理。这一变化的背后是数据模型的升级，跟进不再依附于某一单据，而是独立于主数据、可被统计、可被权限治理的一级业务对象。对以销售过程为核心的企业而言，这意味着客户全生命周期的每一次触达，都能够被结构化地沉淀、被查询和分析。</p>
+
+                <h3>2. 消息通知支持自定义配置</h3>
+
+                <p>新版Cordys CRM的消息通知功能从固定推送升级为企业可编排的通知中心。通知的触发源覆盖标准功能与自定义表单两级，触发方式支持动作触发、定时任务、字段条件三类，接收人则可以按照角色、部门或指定成员进行配置，触达渠道可以在站内信、邮件、企业微信、钉钉、飞书之间自由组合。谁在什么条件下、以什么方式被触达，成为了一条企业自有的业务规则，而非产品默认值。</p>
+
+                <h3>3. 自定义表单+Webhook：对接ERP系统</h3>
+
+                <p>在L2C的主线链路以外，还有一些零散业务数据通过Excel流转，例如费用申请、采购入库、收款登记等。这些场景不属于L2C主流程，却持续消耗业务人员大量精力，一旦出现问题，往往无迹可寻。</p>
+
+                <p>Cordys CRM通过自定义表单解决这类场景存在的数据管理问题。用户可以通过简单的拖拽操作自定义表单（包含字段、数据源、权限配置等），并将表单交付给合同、订单等核心模块进行调用，使其与L2C主链路融为一体。</p>
+
+                <p>这一能力的典型用法是，通过自定义表单承接业务分散数据，同时配置审批流规则，开启Webhook功能，将数据推送至ERP业务系统。</p>
+
+                <p>以合同结算为例，这类业务在CRM系统内无现成模块，通过配置自定义表单可以实现业务数据的统一管理。然后，基于自定义表单配置多级审批流程，开启Webhook功能，业务数据审批通过后会将整张单据的结构化数据推送给ERP的接收接口，ERP侧完成字段映射与校验、生成应收凭证并进入结算流程，结算结果再回写至CRM系统，从而形成业务与财务的闭环。在整套链路中，CRM系统负责受理、流转与留痕，ERP系统负责核算与记账，两端标准对接，业务人员无需在系统间进行重复录入。</p>
+
+                <figure>
+                    <img src="../images/blog/cordys-53.jpg" alt="Cordys CRM审批流程设计" loading="lazy"
+                         decoding="async" />
+                </figure>
+                <p class="article-caption">图5 Cordys CRM审批流程设计</p>
+
+                <p>需要说明的是，这一设计理念也体现了Cordys CRM对“数字化”的独特理解：不是把所有业务都塞进CRM，而是让CRM成为业务流的入口与编排层。主干业务用系统模块承接，长尾业务用自定义表单承接，两者共享同一套权限、同一个审批引擎、同一种留痕机制，再通过Webhook、MCP这类标准出口与外部系统衔接。</p>
+
+                <h2>三、WorkBuddy+Cordys CRM Skills：适配多业务场景</h2>
+
+                <p>Cordys CRM Skills是Cordys CRM项目组面向办公智能体应用场景开发的技能能力引擎。通过WorkBuddy与Cordys CRM Skills的的结合，企业用户可以实现多角色、多业务场景的AI协作。用户在与WorkBuddy对话时，借助Cordys CRM Skills的角色自适应能力，自动完成身份识别、角色匹配、角色上下文加载等工作，让不同的角色自动化进入适配的销售管理场景，实现“千人千面”的智能体验。</p>
+
+                <p>借助Cordys CRM Skills，<strong>一线销售人员</strong>可以快速录入线索及跟进记录，查看推进过程并研判商机；<strong>销售经理</strong>可以快速制作团队任务看板，并且对团队的线索转化率、商机质量、阶段分布进行深度分析；<strong>销售运营</strong>可以借助AI能力实现销售线索自动分配等管理操作，降低重复工作量，同时提升信息分发的准确率；<strong>财务管理人员</strong>可以借助AI能力打通商机数据与合同模板，快速唤起合同创建流程，减少重复录入，并且实现台账的自动校对，提升财务管理的效率。</p>
+
+                <figure>
+                    <img src="../images/blog/cordys-54.jpg" alt="销售经理通过Cordys CRM Skills查看销售跟进情况" loading="lazy"
+                         decoding="async" />
+                </figure>
+                <p class="article-caption">图6 销售经理通过Cordys CRM Skills查看销售跟进情况</p>
+
+                <figure>
+                    <img src="../images/blog/cordys-55.jpg" alt="财务管理人员通过Cordys CRM Skills生成订单核查表" loading="lazy"
+                         decoding="async" />
+                </figure>
+                <p class="article-caption">图7 财务管理人员通过Cordys CRM Skills生成订单核查表</p>
+
+                <figure>
+                    <img src="../images/blog/cordys-56.jpg" alt="飞致云旗下开源产品矩阵" loading="lazy"
+                         decoding="async" />
+                </figure>
+            </div>
+        </article>
+    </main>
+    <!-- Contact Section -->
+    <section class="section section--contact" id="contact">
+        <div class="container">
+            <h2 class="section__title">联系我们</h2>
+            <p class="section__subtitle">想要进一步了解 Cordys? 欢迎通过以下方式联系我们。</p>
+            <div class="contact__card">
+                <div class="contact__grid">
+                    <div class="contact__column">
+                        <h3 class="contact__label">购买咨询</h3>
+                        <div class="contact__qr">
+                            <img src="../images/wechat-customer.jpg" alt="购买咨询二维码" loading="lazy" />
+                        </div>
+                    </div>
+                    <div class="contact__column">
+                        <h3 class="contact__label">技术交流群</h3>
+                        <div class="contact__qr">
+                            <img src="../images/qrcode.png?v=2" alt="技术交流群二维码" loading="lazy" />
+                        </div>
+                    </div>
+                    <div class="contact__column contact__column--info">
+                        <h3 class="contact__label">联系方式</h3>
+                        <div class="contact__info-list">
+                            <div class="contact__info-item">
+                                <span class="contact__info-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18"
+                                         height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path
+                                              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                    </svg></span>
+                                <span>400-052-0755</span>
+                            </div>
+                            <div class="contact__info-item">
+                                <span class="contact__info-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18"
+                                         height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                        <polyline points="22,6 12,13 2,6" />
+                                    </svg></span>
+                                <span>support@fit2cloud.com</span>
+                            </div>
+                            <div class="contact__info-item">
+                                <span class="contact__info-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18"
+                                         height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" />
+                                        <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z" />
+                                    </svg></span>
+                                <a href="https://jsj.top/f/UFPJsq" target="_blank" rel="noopener noreferrer">产品预约演示</a>
+                            </div>
+                            <div class="contact__info-item">
+                                <span class="contact__info-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18"
+                                         height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                                        <polyline points="7 10 12 15 17 10" />
+                                        <line x1="12" y1="15" x2="12" y2="3" />
+                                    </svg></span>
+                                <a href="../download/introduce-cordys_2026.pdf" target="_blank"
+                                   rel="noopener noreferrer">产品 PPT 材料</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact__partner">
+                <h3 class="contact__label">申请成为合作伙伴</h3>
+                <p class="contact__partner-desc">Cordys CRM 咨询和实施合作伙伴积极招募中，共创 AI CRM 新时代。</p>
+                <a href="https://jsj.top/f/vKGHRP" target="_blank" class="contact__partner-cta"
+                   rel="noopener noreferrer">立即申请</a>
+            </div>
+        </div>
+
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__main">
+                <div class="footer__brand">
+                    <a href="../index.html" class="footer__brand-link" aria-label="Cordys CRM 首页">
+                        <img src="../images/favicon.png" alt="Cordys CRM Logo" />
+                        <span>Cordys CRM</span>
+                    </a>
+                    <p class="footer__desc">新一代开源 AI CRM 系统，帮助企业实现从线索到回款的全生命周期管理。</p>
+                </div>
+                <nav class="footer__nav" aria-label="底部导航">
+                    <div class="footer__group">
+                        <h2 class="footer__title">产品</h2>
+                        <ul class="footer__links">
+                            <li><a href="../download/introduce-cordys_2026.pdf" target="_blank"
+                                   rel="noopener noreferrer">产品介绍</a></li>
+                            <li><a href="../blog.html">产品动态</a></li>
+                            <li><a href="../pricing.html">产品价格</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__group">
+                        <h2 class="footer__title">资源</h2>
+                        <ul class="footer__links">
+                            <li><a href="https://docs.fit2cloud.com/cordys/" target="_blank"
+                                   rel="noopener noreferrer">在线文档</a></li>
+                            <li><a href="https://bbs.fit2cloud.com/c/crm/4" target="_blank"
+                                   rel="noopener noreferrer">用户论坛</a></li>
+                            <li><a href="https://github.com/1Panel-dev/CordysCRM" target="_blank"
+                                   rel="noopener noreferrer">GitHub 仓库</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__group">
+                        <h2 class="footer__title">联系</h2>
+                        <ul class="footer__links">
+                            <li><a href="https://jsj.top/f/UFPJsq" target="_blank" rel="noopener noreferrer">产品预约演示</a>
+                            </li>
+                            <li><a href="https://fit2cloud.com/about/index.html" target="_blank"
+                                   rel="noopener noreferrer">关于飞致云</a></li>
+                            <li><a href="https://www.fit2cloud.com/" target="_blank" rel="noopener noreferrer">飞致云官网</a>
+                            </li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__text">2014-2026 版权所有©杭州飞致云信息科技有限公司</p>
+                <a class="footer__beian" href="https://beian.miit.gov.cn/" target="_blank"
+                   rel="noopener noreferrer">浙ICP备14038283号-11</a>
+            </div>
+        </div>
+    </footer>
+    <script src="../js/main.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
