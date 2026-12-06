@@ -1529,4 +1529,14 @@
       <image:title>1Panel AI 一体机（方案四）实测报告：4 台 GB10 集群部署 DeepSeek-V4.1-Flash-1017</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://1panel.cn/blog/1panel-ai-appliance-plan1-benchmark.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://1panel.cn/images/blog/1panel-ai-appliance-plan1-benchmark/cover.png</image:loc>
+      <image:title>1Panel AI 一体机（方案一）实测报告：单台 GB10 部署 Qwen4-35B-A3B</image:title>
+    </image:image>
+  </url>
 </urlset>
