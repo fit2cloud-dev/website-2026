@@ -704,14 +704,14 @@
           </div>
         </div>
       </section>
-      <section class="section-padding bg-white">
+      <section id="integrations" class="section-padding bg-white">
         <div class="container-custom">
           <div class="text-center max-w-4xl mx-auto mb-16">
             <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">快速嵌入各类系统</h2>
             <p class="text-xl text-gray-600 leading-relaxed">零编码快速集成，让现有系统瞬间拥有 AI 能力</p>
           </div>
-          <div class="grid lg:grid-cols-2 gap-12 mb-16">
-            <div class="bg-gradient-to-br from-primary/5 to-purple-100/50 rounded-3xl p-8 lg:p-10">
+          <div class="grid lg:grid-cols-3 gap-8 mb-16">
+            <div class="embed-panel bg-gradient-to-br from-primary/5 to-purple-100/50 rounded-3xl p-8">
               <div class="flex items-center space-x-4 mb-6 h-16">
                 <div class="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center flex-shrink-0">
                   <svg
@@ -732,10 +732,10 @@
                   </svg>
                 </div>
                 <div class="flex items-center h-full">
-                  <h3 class="text-2xl font-bold text-gray-900">零编码快速嵌入</h3>
+                  <h3 class="text-xl font-bold text-gray-900">零编码快速嵌入</h3>
                 </div>
               </div>
-              <p class="text-lg text-gray-700 leading-relaxed mb-8">
+              <p class="text-base text-gray-700 leading-relaxed mb-8">
                 MaxKB 支持零编码快速嵌入到网站、办公系统（企业微信/钉钉/飞书）和第三方业务系统，
                 让已有系统快速拥有智能问答能力，提高用户满意度。
               </p>
@@ -837,12 +837,12 @@
                   ><span class="text-gray-700">移动端 APP</span>
                 </div>
               </div>
-              <div class="relative">
+              <div class="relative embed-panel__media">
                 <img src="images/lingdaima.png" alt="办公系统集成" class="w-full h-48 object-cover rounded-2xl" />
                 <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent rounded-2xl"></div>
               </div>
             </div>
-            <div class="bg-gradient-to-br from-blue-50 to-indigo-100/50 rounded-3xl p-8 lg:p-10">
+            <div class="embed-panel bg-gradient-to-br from-blue-50 to-indigo-100/50 rounded-3xl p-8">
               <div class="flex items-center space-x-4 mb-6 h-16">
                 <div class="w-16 h-16 bg-blue-600 rounded-2xl flex items-center justify-center flex-shrink-0">
                   <svg
@@ -862,10 +862,10 @@
                   </svg>
                 </div>
                 <div class="flex items-center h-full">
-                  <h3 class="text-2xl font-bold text-gray-900">开放 API 接口</h3>
+                  <h3 class="text-xl font-bold text-gray-900">开放 API 接口</h3>
                 </div>
               </div>
-              <p class="text-lg text-gray-700 leading-relaxed mb-8">
+              <p class="text-base text-gray-700 leading-relaxed mb-8">
                 MaxKB 实现 AI 能力并对外开放 API，业务系统可以调用 MaxKB 的 API 来实现 AI 审核和决策，
                 大幅度提升业务效率和决策质量。
               </p>
@@ -885,8 +885,70 @@
                   </div>
                 </div>
               </div>
-              <div class="relative">
+              <div class="relative embed-panel__media">
                 <img src="images/kaifang-api.png" alt="API 接口集成" class="w-full h-48 object-cover rounded-2xl" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent rounded-2xl"></div>
+              </div>
+            </div>
+            <div class="embed-panel embed-mcp-card rounded-3xl p-8">
+              <div class="flex items-center space-x-4 mb-6 h-16">
+                <div class="embed-mcp-icon w-16 h-16 rounded-2xl flex items-center justify-center flex-shrink-0">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-plug h-8 w-8 text-white"
+                  >
+                    <path d="M12 22v-5"></path>
+                    <path d="M9 8V2"></path>
+                    <path d="M15 8V2"></path>
+                    <path d="M18 8v4a6 6 0 0 1-12 0V8z"></path>
+                  </svg>
+                </div>
+                <div class="flex items-center h-full">
+                  <h3 class="text-xl font-bold text-gray-900">开放 MCP 接口</h3>
+                </div>
+              </div>
+              <p class="text-base text-gray-700 leading-relaxed mb-8">
+                MaxKB V3 把智能体对话与知识库检索开放为门户级 MCP 服务，AI 办公智能体凭对话用户 API Key
+                即可接入，工具清单按用户授权动态生成。
+              </p>
+              <div class="space-y-4 mb-8">
+                <div class="flex items-start space-x-3">
+                  <div class="w-2 h-2 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
+                  <div>
+                    <div class="font-semibold text-gray-900">WorkBuddy</div>
+                    <div class="text-gray-600">办公协同场景直接调用企业知识与智能体</div>
+                  </div>
+                </div>
+                <div class="flex items-start space-x-3">
+                  <div class="w-2 h-2 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
+                  <div>
+                    <div class="font-semibold text-gray-900">千问办公</div>
+                    <div class="text-gray-600">对话中实时检索 MaxKB 知识库</div>
+                  </div>
+                </div>
+                <div class="flex items-start space-x-3">
+                  <div class="w-2 h-2 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
+                  <div>
+                    <div class="font-semibold text-gray-900">豆包工作</div>
+                    <div class="text-gray-600">跨系统复用已授权的智能体能力</div>
+                  </div>
+                </div>
+              </div>
+              <div class="relative embed-panel__media">
+                <img
+                  src="images/kaifang-mcp.webp"
+                  alt="MCP 接口集成"
+                  class="w-full h-48 object-cover rounded-2xl"
+                  loading="lazy"
+                />
                 <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent rounded-2xl"></div>
               </div>
             </div>

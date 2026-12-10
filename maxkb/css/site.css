@@ -386,3 +386,21 @@ body[data-page-kind="blog-article"] .blog-article-content .cta-actions .cta-btn-
 body[data-page-kind="blog-article"] .blog-article-content .cta-actions .cta-btn--outline:hover {
   color: #4a45e6;
 }
+
+/* 首页 · 快速嵌入各类系统：三卡片等高、配图底部对齐，MCP 卡片独立配色 */
+.embed-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.embed-panel__media {
+  margin-top: auto;
+}
+
+.embed-mcp-card {
+  background-image: linear-gradient(to bottom right, #eef2ff 0%, #e0f2fe 100%);
+}
+
+.embed-mcp-icon {
+  background-image: linear-gradient(to bottom right, #4f46e5 0%, #0284c7 100%);
+}

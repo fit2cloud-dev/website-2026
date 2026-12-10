@@ -279,7 +279,7 @@
                     </div>
                     <h3 class="text-lg font-bold text-gray-900 mb-2">本地 AI 模型</h3>
                     <p class="text-gray-600 leading-relaxed">
-                      基于 vLLM 运行 Qwen3.6-35B-A3B-FP8 多模态模型，智能密度高，并发效率高。
+                      基于 vLLM 运行 Qwen4-35B-A3B 多模态模型，35B 总参数、3B 激活，单卡即可承载。
                     </p>
                   </div>
                   <div
@@ -324,80 +324,122 @@
                 <span class="text-primary">本地 AI 模型</span> 性能
               </h2>
               <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-                基于同款硬件的 Qwen3.6-35B-A3B 实测数据，开源可复现，全面超越 GPT-OSS-120B
+                基于同款硬件的 Qwen4-35B-A3B 实测，NVFP4 吞吐较 FP8 提升 50%～95%
               </p>
             </div>
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
               <div class="rounded-2xl bg-white border border-gray-100 shadow-sm overflow-hidden">
                 <div class="px-6 py-4 border-b border-gray-100 bg-primary/5">
-                  <h3 class="text-lg font-bold text-gray-900">推理速度（vLLM，BF16）</h3>
+                  <h3 class="text-lg font-bold text-gray-900">整机输出吞吐峰值（tokens/s）</h3>
                 </div>
                 <div class="overflow-x-auto">
                   <table class="w-full text-sm">
                     <thead class="bg-gray-50">
                       <tr>
                         <th class="px-4 py-3 text-left font-semibold text-gray-700">场景</th>
-                        <th class="px-4 py-3 text-left font-semibold text-gray-700">输出长度</th>
-                        <th class="px-4 py-3 text-right font-semibold text-gray-700">速度</th>
+                        <th class="px-4 py-3 text-right font-semibold text-gray-700">FP8</th>
+                        <th class="px-4 py-3 text-right font-semibold text-gray-700">NVFP4</th>
+                        <th class="px-4 py-3 text-right font-semibold text-gray-700">提升</th>
                       </tr>
                     </thead>
                     <tbody class="divide-y divide-gray-100">
                       <tr>
-                        <td class="px-4 py-3 text-gray-700">短回复</td>
-                        <td class="px-4 py-3 text-gray-600">128 tokens</td>
-                        <td class="px-4 py-3 text-right font-semibold text-primary">约 31 TPS</td>
+                        <td class="px-4 py-3 text-gray-700">
+                          短对话<div class="text-xs text-gray-500">1K / 256</div>
+                        </td>
+                        <td class="px-4 py-3 text-right text-gray-600">156.81</td>
+                        <td class="px-4 py-3 text-right font-semibold text-primary">246.59</td>
+                        <td class="px-4 py-3 text-right text-gray-500">+57.3%</td>
                       </tr>
                       <tr>
-                        <td class="px-4 py-3 text-gray-700">中等回复</td>
-                        <td class="px-4 py-3 text-gray-600">1,024 tokens</td>
-                        <td class="px-4 py-3 text-right font-semibold text-primary">约 32 TPS</td>
+                        <td class="px-4 py-3 text-gray-700">
+                          文档问答<div class="text-xs text-gray-500">4K / 512</div>
+                        </td>
+                        <td class="px-4 py-3 text-right text-gray-600">141.13</td>
+                        <td class="px-4 py-3 text-right font-semibold text-primary">212.33</td>
+                        <td class="px-4 py-3 text-right text-gray-500">+50.5%</td>
                       </tr>
                       <tr>
-                        <td class="px-4 py-3 text-gray-700">长回复</td>
-                        <td class="px-4 py-3 text-gray-600">3,831 tokens</td>
-                        <td class="px-4 py-3 text-right font-semibold text-primary">约 32 TPS</td>
+                        <td class="px-4 py-3 text-gray-700">
+                          长文档总结 / RAG<div class="text-xs text-gray-500">8K / 1K</div>
+                        </td>
+                        <td class="px-4 py-3 text-right text-gray-600">145.37</td>
+                        <td class="px-4 py-3 text-right font-semibold text-primary">218.62</td>
+                        <td class="px-4 py-3 text-right text-gray-500">+50.4%</td>
+                      </tr>
+                      <tr>
+                        <td class="px-4 py-3 text-gray-700">
+                          通用复杂任务<div class="text-xs text-gray-500">16K / 2K</div>
+                        </td>
+                        <td class="px-4 py-3 text-right text-gray-600">144.92</td>
+                        <td class="px-4 py-3 text-right font-semibold text-primary">224.78</td>
+                        <td class="px-4 py-3 text-right text-gray-500">+55.1%</td>
+                      </tr>
+                      <tr>
+                        <td class="px-4 py-3 text-gray-700">
+                          AI 编程 / Agent<div class="text-xs text-gray-500">84K / 1K</div>
+                        </td>
+                        <td class="px-4 py-3 text-right text-gray-600">64.19</td>
+                        <td class="px-4 py-3 text-right font-semibold text-primary">125.38</td>
+                        <td class="px-4 py-3 text-right text-gray-500">+95.3%</td>
                       </tr>
                     </tbody>
                   </table>
                 </div>
                 <p class="px-6 py-3 text-xs text-gray-500 border-t border-gray-100">
-                  首 token 延迟约 0.1s，输出长度变化下速度稳定
+                  单台 GB10 / 128GB 统一内存，vLLM 实测；取各并发档位峰值
                 </p>
               </div>
               <div class="rounded-2xl bg-white border border-gray-100 shadow-sm overflow-hidden">
                 <div class="px-6 py-4 border-b border-gray-100 bg-primary/5">
-                  <h3 class="text-lg font-bold text-gray-900">多用户并发（RAG 场景）</h3>
+                  <h3 class="text-lg font-bold text-gray-900">多用户并发（NVFP4 短对话）</h3>
                 </div>
                 <div class="overflow-x-auto">
                   <table class="w-full text-sm">
                     <thead class="bg-gray-50">
                       <tr>
-                        <th class="px-4 py-3 text-left font-semibold text-gray-700">并发用户</th>
-                        <th class="px-4 py-3 text-left font-semibold text-gray-700">适用场景</th>
-                        <th class="px-4 py-3 text-right font-semibold text-gray-700">总吞吐</th>
+                        <th class="px-4 py-3 text-left font-semibold text-gray-700">并发</th>
+                        <th class="px-4 py-3 text-left font-semibold text-gray-700">典型场景</th>
+                        <th class="px-4 py-3 text-right font-semibold text-gray-700">首字延时</th>
+                        <th class="px-4 py-3 text-right font-semibold text-gray-700">整机吞吐</th>
                       </tr>
                     </thead>
                     <tbody class="divide-y divide-gray-100">
                       <tr>
-                        <td class="px-4 py-3 text-gray-700">5～10 人</td>
-                        <td class="px-4 py-3 text-gray-600">小团队助手</td>
-                        <td class="px-4 py-3 text-right font-semibold text-primary">65～82 TPS</td>
+                        <td class="px-4 py-3 text-gray-700">4</td>
+                        <td class="px-4 py-3 text-gray-600">小团队问答</td>
+                        <td class="px-4 py-3 text-right text-gray-600">0.46s</td>
+                        <td class="px-4 py-3 text-right font-semibold text-primary">128.93</td>
                       </tr>
                       <tr>
-                        <td class="px-4 py-3 text-gray-700">20～50 人</td>
+                        <td class="px-4 py-3 text-gray-700">8</td>
                         <td class="px-4 py-3 text-gray-600">部门级部署</td>
-                        <td class="px-4 py-3 text-right font-semibold text-primary">186～308 TPS</td>
+                        <td class="px-4 py-3 text-right text-gray-600">0.69s</td>
+                        <td class="px-4 py-3 text-right font-semibold text-primary">175.33</td>
                       </tr>
                       <tr>
-                        <td class="px-4 py-3 text-gray-700">100 人</td>
+                        <td class="px-4 py-3 text-gray-700">16</td>
                         <td class="px-4 py-3 text-gray-600">企业峰值</td>
-                        <td class="px-4 py-3 text-right font-semibold text-primary">约 424 TPS</td>
+                        <td class="px-4 py-3 text-right text-gray-600">0.99s</td>
+                        <td class="px-4 py-3 text-right font-semibold text-primary">246.59</td>
+                      </tr>
+                      <tr>
+                        <td class="px-4 py-3 text-gray-700">24</td>
+                        <td class="px-4 py-3 text-gray-600">吞吐优先</td>
+                        <td class="px-4 py-3 text-right text-gray-600">7.95s</td>
+                        <td class="px-4 py-3 text-right font-semibold text-primary">244.32</td>
+                      </tr>
+                      <tr>
+                        <td class="px-4 py-3 text-gray-700">32</td>
+                        <td class="px-4 py-3 text-gray-600">极限压测</td>
+                        <td class="px-4 py-3 text-right text-gray-600">15.10s</td>
+                        <td class="px-4 py-3 text-right font-semibold text-primary">246.41</td>
                       </tr>
                     </tbody>
                   </table>
                 </div>
                 <p class="px-6 py-3 text-xs text-gray-500 border-t border-gray-100">
-                  200 token 回复、思考模式关闭，零错误完成
+                  短对话（1K / 256 tokens）实测；并发超过 16 后吞吐见顶，首字延时明显上升
                 </p>
               </div>
             </div>
@@ -408,48 +450,42 @@
               <div class="px-6 py-5">
                 <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-sm text-gray-700">
                   <li class="flex items-start gap-2">
-                    <span class="text-primary font-bold">·</span><span>35B 总参数、3B 激活（MoE），推理成本低</span>
+                    <span class="text-primary font-bold">·</span><span>35B 总参数、3B 激活（MoE，256 选 8 专家）</span>
                   </li>
                   <li class="flex items-start gap-2">
-                    <span class="text-primary font-bold">·</span><span>原生 262K 上下文，可扩展至 1M+</span>
+                    <span class="text-primary font-bold">·</span><span>原生 1M tokens 上下文（1,048,576）</span>
                   </li>
                   <li class="flex items-start gap-2">
-                    <span class="text-primary font-bold">·</span><span>多模态：文本、图像、视频输入</span>
+                    <span class="text-primary font-bold">·</span><span>多模态：文本、图片、视频输入</span>
                   </li>
                   <li class="flex items-start gap-2">
-                    <span class="text-primary font-bold">·</span><span>思考模式、工具调用 / MCP</span>
+                    <span class="text-primary font-bold">·</span><span>思考强度可调，支持工具调用与 Agent 任务</span>
                   </li>
                   <li class="flex items-start gap-2">
-                    <span class="text-primary font-bold">·</span><span>MMLU-Pro 85.3、GPQA Diamond 84.2</span>
+                    <span class="text-primary font-bold">·</span><span>GPQA 86.9、DeepSWE 61.8</span>
                   </li>
                   <li class="flex items-start gap-2">
-                    <span class="text-primary font-bold">·</span><span>经典推理题全通过，Apache 2.0 开源</span>
+                    <span class="text-primary font-bold">·</span><span>Apache 2.0 开源，vLLM / SGLang 均可部署</span>
                   </li>
                 </ul>
               </div>
             </div>
             <p class="text-center text-sm text-gray-500 mt-8">
               数据来源：<a
-                href="https://github.com/adadrag/qwen3.5-dgx-spark"
+                href="https://1panel.cn/blog/1panel-ai-appliance-plan1-benchmark.html"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="text-primary hover:underline font-medium"
-                >Qwen3.6-35B-A3B on NVIDIA DGX Spark</a
-              >、<a
-                href="https://blog.csdn.net/u010026928/article/details/158582591"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="text-primary hover:underline font-medium"
-                >【实测】NVIDIA DGX Spark 本地部署 Qwen3.6-35B-A3B-FP8 完整教程</a
+                >1Panel AI 一体机（方案一）实测报告：单台 GB10 部署 Qwen4-35B-A3B</a
               >
             </p>
             <p class="text-center text-sm text-gray-500 mt-4">
               Model Card：<a
-                href="https://huggingface.co/Qwen/Qwen3.6-35B-A3B-FP8"
+                href="https://www.modelscope.cn/models/Qwen/Qwen4-35B-A3B"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="text-primary hover:underline font-medium"
-                >Huggingface: Qwen3.6-35B-A3B-FP8</a
+                >ModelScope: Qwen4-35B-A3B</a
               >
             </p>
           </div>
