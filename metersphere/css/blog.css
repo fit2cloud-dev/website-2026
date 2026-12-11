@@ -3,10 +3,25 @@
    参考 1Panel blog 页面布局设计
    ============================================ */
 
+/* --- 顶部导航适配深紫 banner（未滚动时白色，滚动后恢复深色） --- */
+#topnav:not(.nav-sticky) .navigation-menu.nav-light > li > a {
+    color: #ffffff;
+}
+
+#topnav:not(.nav-sticky) .navigation-menu.nav-light > li:hover > a,
+#topnav:not(.nav-sticky) .navigation-menu.nav-light > li.active > a {
+    color: #ffffff !important;
+    opacity: 0.8;
+}
+
+#topnav:not(.nav-sticky) .navigation-menu.nav-light .has-submenu .menu-arrow {
+    border-color: rgba(255, 255, 255, 0.8);
+}
+
 /* --- 页面标题区 --- */
 .blog-page-header {
     background: linear-gradient(135deg, #783887 0%, #4a1a6b 100%);
-    padding: 100px 0 64px;
+    padding: 140px 0 64px;
     text-align: center;
 }
 
@@ -48,7 +63,7 @@
 
 @media (max-width: 768px) {
     .blog-page-header {
-        padding: 80px 0 48px;
+        padding: 110px 0 48px;
     }
     .blog-page-title {
         font-size: 30px;
