@@ -842,6 +842,34 @@
     }
 }
 
+/* 首页 Hero 安全公告链接 */
+.security-notice-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #5a6472;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.security-notice-link:hover {
+    color: #e74c3c;
+    text-decoration: none;
+}
+
+.security-badge {
+    display: inline-block;
+    background: #fff0f0;
+    color: #e74c3c;
+    border: 1px solid #ffd4d4;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 2px 9px;
+    border-radius: 4px;
+    white-space: nowrap;
+}
+
 /* ============================================================
  * 联系我们
  * ============================================================ */

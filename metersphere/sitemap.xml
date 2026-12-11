@@ -2,18 +2,32 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://metersphere.io/</loc>
-    <lastmod>2026-04-03</lastmod>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
   </url>
   <url>
     <loc>https://metersphere.io/index.html</loc>
-    <lastmod>2026-04-03</lastmod>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
   </url>
   <url>
     <loc>https://metersphere.io/pricing.html</loc>
-    <lastmod>2026-04-03</lastmod>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://metersphere.io/blog.html</loc>
-    <lastmod>2026-06-08</lastmod>
-  </url>  
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://metersphere.io/blog/2026-12-11-%E9%87%8D%E8%A6%81%E9%80%9A%E7%9F%A5-MeterSphere%E6%BC%8F%E6%B4%9E%E9%80%9A%E7%9F%A5%E5%8F%8A%E4%BF%AE%E5%A4%8D%E6%96%B9%E6%A1%88.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

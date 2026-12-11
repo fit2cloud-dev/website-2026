@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "重要通知丨MeterSphere 漏洞通知及修复方案",
+    "pid": "v3.6.11-lts",
+    "filename": "2026-12-11-重要通知-MeterSphere漏洞通知及修复方案.html",
+    "local": true
+  },
+  {
     "date": "2025-11-25",
     "title": "操作教程｜在MeterSphere中通过AI生成测试用例",
     "pid": "728f71a9-52c1-4dfb-80ad-7ed60882c9f3",

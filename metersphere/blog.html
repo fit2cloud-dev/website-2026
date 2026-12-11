@@ -335,8 +335,12 @@
                     return parts[0] + '年' + parseInt(parts[1]) + '月' + parseInt(parts[2]) + '日';
                 }
 
-                function makeUrl(pid) {
-                    return 'https://blog.fit2cloud.com/?p=' + pid;
+                function makeUrl(a) {
+                    // 本地文章（如安全公告）直接链接到 blog/ 目录下的 HTML 文件
+                    if (a.local && a.filename) {
+                        return 'blog/' + encodeURIComponent(a.filename);
+                    }
+                    return 'https://blog.fit2cloud.com/?p=' + a.pid;
                 }
 
                 function renderArticles(page) {
@@ -353,9 +357,10 @@
                         html += '<div class="blog-card-body">';
                         html += '<time class="blog-date">' + formatDate(a.date) + '</time>';
                         html += '<h2 class="blog-title">';
-                        html += '<a href="' + makeUrl(a.pid) + '" target="_blank">' + a.title + '</a>';
+                        var target = a.local ? '' : ' target="_blank"';
+                        html += '<a href="' + makeUrl(a) + '"' + target + '>' + a.title + '</a>';
                         html += '</h2>';
-                        html += '<a href="' + makeUrl(a.pid) + '" target="_blank" class="blog-read-more">阅读全文 →</a>';
+                        html += '<a href="' + makeUrl(a) + '"' + target + ' class="blog-read-more">阅读全文 →</a>';
                         html += '</div>';
                         html += '</article>';
                     });

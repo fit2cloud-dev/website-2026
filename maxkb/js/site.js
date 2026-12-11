@@ -309,6 +309,33 @@
     });
   }
 
+  function installBilibiliEmbeds() {
+    var blocks = document.querySelectorAll('[data-bilibili-embed]');
+    if (!blocks.length) return;
+
+    blocks.forEach(function (block) {
+      var frame = block.querySelector('.video-embed__frame');
+      var poster = frame && frame.querySelector('.video-embed__poster');
+      var bvid = block.getAttribute('data-bvid');
+      if (!frame || !poster || !bvid) return;
+
+      poster.addEventListener('click', function () {
+        var iframe = document.createElement('iframe');
+        iframe.src = 'https://player.bilibili.com/player.html?bvid=' + encodeURIComponent(bvid) +
+          '&page=1&high_quality=1&danmaku=1&autoplay=1';
+        iframe.title = 'MaxKB V3 发布短片';
+        iframe.setAttribute('frameborder', '0');
+        iframe.setAttribute('scrolling', 'no');
+        iframe.setAttribute('allowfullscreen', 'true');
+        iframe.setAttribute('allow', 'autoplay; fullscreen; picture-in-picture');
+        iframe.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
+        frame.appendChild(iframe);
+        frame.classList.add('is-playing');
+        if (poster.parentNode) poster.parentNode.removeChild(poster);
+      });
+    });
+  }
+
   function installFileProtocolNavigation() {
     if (window.location.protocol !== 'file:') return;
 
@@ -342,6 +369,7 @@
   installScenarioTabs();
   installCompareTabs();
   installOfficeTabs();
+  installBilibiliEmbeds();
 
   document.addEventListener('click', function () { closeMenus(); });
   document.addEventListener('keydown', function (event) {

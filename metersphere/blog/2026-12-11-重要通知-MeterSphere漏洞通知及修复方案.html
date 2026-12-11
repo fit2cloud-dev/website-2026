@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="utf-8" />
+        <title>重要通知丨MeterSphere 漏洞通知及修复方案 - MeterSphere 产品动态</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="referrer" content="strict-origin-when-cross-origin" />
+        <link rel="icon" href="../images/favicon.ico" />
+        <link href="../css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+        <link href="../css/style.css" rel="stylesheet" type="text/css" />
+        <style>
+            body {
+                background: #f8f9fc;
+                font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            }
+            .blog-article {
+                max-width: 800px;
+                margin: 0 auto;
+                padding: 32px 24px;
+            }
+            .blog-article-nav {
+                text-align: center;
+                padding: 24px 0;
+            }
+            .blog-article-nav a {
+                color: #783887;
+                text-decoration: none;
+                font-size: 15px;
+            }
+            .blog-article-nav a:hover {
+                text-decoration: underline;
+            }
+            .blog-article h1 {
+                font-size: 2em;
+                font-weight: 700;
+                color: #1a1a2e;
+                margin-bottom: 12px;
+                line-height: 1.3;
+            }
+            .blog-article .blog-meta {
+                color: #783887;
+                font-size: 14px;
+                margin-bottom: 32px;
+            }
+            .blog-article .blog-content {
+                background: #fff;
+                padding: 40px;
+                border-radius: 12px;
+                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+                line-height: 1.8;
+                color: #333;
+            }
+            .blog-article .blog-content h2 {
+                font-size: 1.5em;
+                font-weight: 600;
+                color: #1a1a2e;
+                margin: 32px 0 16px;
+                padding-top: 8px;
+            }
+            .blog-article .blog-content h3 {
+                font-size: 1.2em;
+                font-weight: 600;
+                color: #333;
+                margin: 24px 0 12px;
+            }
+            .blog-article .blog-content p {
+                margin-bottom: 16px;
+                font-size: 16px;
+            }
+            .blog-article .blog-content img {
+                max-width: 100%;
+                height: auto;
+                border-radius: 8px;
+                margin: 16px 0;
+            }
+            .blog-article .blog-content ul,
+            .blog-article .blog-content ol {
+                margin-bottom: 16px;
+                padding-left: 24px;
+            }
+            .blog-article .blog-content li {
+                margin-bottom: 8px;
+                font-size: 15px;
+            }
+            .blog-article .blog-content blockquote {
+                border-left: 3px solid #783887;
+                padding: 12px 20px;
+                margin: 16px 0;
+                background: #faf5ff;
+                border-radius: 0 8px 8px 0;
+            }
+            .blog-source-link {
+                text-align: center;
+                margin: 32px 0 16px;
+            }
+            .blog-source-link a {
+                color: #783887;
+                text-decoration: none;
+                font-size: 14px;
+                border: 1px solid #783887;
+                padding: 8px 20px;
+                border-radius: 6px;
+                transition: all 0.3s;
+                display: inline-block;
+                margin: 4px;
+            }
+            .blog-source-link a:hover {
+                background: #783887;
+                color: #fff;
+            }
+            .notice-banner {
+                background: #fff4f4;
+                border: 1px solid #ffd6d6;
+                border-left: 4px solid #e74c3c;
+                border-radius: 8px;
+                padding: 16px 20px;
+                margin-bottom: 28px;
+                color: #b92b27;
+            }
+            .notice-banner strong {
+                display: block;
+                font-size: 17px;
+                margin-bottom: 6px;
+            }
+            .version-tag {
+                display: inline-block;
+                background: #e74c3c;
+                color: #fff;
+                font-weight: 700;
+                padding: 2px 10px;
+                border-radius: 5px;
+                font-size: 15px;
+            }
+            .blog-article .blog-content table {
+                width: 100%;
+                border-collapse: collapse;
+                margin: 16px 0;
+                font-size: 15px;
+            }
+            .blog-article .blog-content table th,
+            .blog-article .blog-content table td {
+                border: 1px solid #e5e7eb;
+                padding: 10px 14px;
+                text-align: left;
+            }
+            .blog-article .blog-content table th {
+                background: #f6f7f9;
+                font-weight: 600;
+            }
+            @media (max-width: 768px) {
+                .blog-article h1 {
+                    font-size: 1.5em;
+                }
+                .blog-article .blog-content {
+                    padding: 24px 20px;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="blog-article-nav">
+            <a href="../blog.html">← 返回产品动态</a>
+        </div>
+        <article class="blog-article">
+            <h1>重要通知丨MeterSphere 漏洞通知及修复方案</h1>
+            <p class="blog-meta">发布于 2026年12月11日</p>
+            <div class="blog-content">
+                <div class="notice-banner">
+                    <strong>⚠️ 安全提醒</strong>
+                    我们近期发现并修复了 MeterSphere 中存在的若干安全漏洞。请所有用户尽快升级至最新版本 <span class="version-tag">v3.6.11-lts</span>，以保障您的系统和数据安全。
+                </div>
+
+                <p>尊敬的用户：</p>
+                <p>为持续保障 MeterSphere 用户的数据与系统安全，飞致云安全团队近期对产品进行了全面的安全审计，发现并修复了一批安全漏洞，涵盖身份认证、权限校验、文件访问、注入攻击等多个层面。目前，相关修复已随 <strong>v3.6.11-lts</strong> 版本正式发布。</p>
+                <p>我们强烈建议所有正在使用受影响版本的用户，<strong>尽快升级至 v3.6.11-lts 或更高版本</strong>，以避免潜在的安全风险。</p>
+
+                <h2>一、受影响版本</h2>
+                <p>本次修复涉及此前发布的各版本，包括但不限于 v3.6.x 及更早版本。请用户以最新版本为目标进行升级。</p>
+
+                <h2>二、主要漏洞及修复内容</h2>
+                <p>本次版本共修复 20 余项安全问题，按类型归纳如下：</p>
+
+                <h3>1. 身份认证与会话安全</h3>
+                <ul>
+                    <li>修复接口签名校验失败后，请求仍可能通过身份验证的问题。</li>
+                    <li>修复登录信息加密所使用的默认密钥强度不足的问题。</li>
+                    <li>修复跨站请求伪造（CSRF）防护令牌使用固定加密参数的问题，并将令牌绑定至登录会话。</li>
+                    <li>修复跨站请求伪造防护令牌加密时重复使用固定初始化向量的问题。</li>
+                    <li>增强集群令牌签名密钥强度。</li>
+                </ul>
+
+                <h3>2. 越权访问与权限校验</h3>
+                <ul>
+                    <li>修复普通用户可越权修改系统访问地址、导致邀请链接指向错误地址的问题。</li>
+                    <li>修复项目管理员在管理成员时可能越权取得系统管理员权限的问题。</li>
+                    <li>修复组织管理员可越权授予系统级权限、进而可能导致远程代码执行的问题。</li>
+                    <li>修复部分项目操作缺少资源归属校验、可能导致跨项目越权的问题。</li>
+                    <li>修复用户可越权读取其他项目成员信息的问题。</li>
+                    <li>修复项目成员可越权读取、修改或删除其他项目自定义字段的问题。</li>
+                    <li>修复组织管理员可越权删除其他组织自定义字段的问题。</li>
+                    <li>修复用户可越权读取其他组织服务集成凭据的问题。</li>
+                    <li>修复组织管理员可越权删除其他组织服务集成配置的问题。</li>
+                    <li>修复项目成员可越权解除其他项目中用例与缺陷或需求的关联的问题。</li>
+                    <li>修复项目成员可越权永久删除其他项目缺陷的问题。</li>
+                </ul>
+
+                <h3>3. 文件访问安全</h3>
+                <ul>
+                    <li>修复项目成员可越权下载其他项目私有文件的问题。</li>
+                    <li>修复文件下载和预览功能因缺少访问校验、可能导致未登录用户读取服务端文件或获取存储资源信息的问题。</li>
+                    <li>修复使用本地存储时，未登录用户可能读取服务器本地文件的问题。</li>
+                </ul>
+
+                <h3>4. 注入攻击与服务端请求伪造</h3>
+                <ul>
+                    <li>修复资源池容量查询中的越权漏洞和服务端请求伪造（SSRF）漏洞。</li>
+                    <li>修复接口文档分享中可能发生的存储型 SQL 注入漏洞。</li>
+                    <li>修复组合查询中可能发生的 SQL 注入漏洞。</li>
+                </ul>
+
+                <h3>5. 报告与资源共享</h3>
+                <ul>
+                    <li>修复接口和场景报告的分享令牌未与对应报告绑定、可能导致跨项目查看报告的问题。</li>
+                    <li>修复接口文档和公共脚本访问时权限校验遗漏、可能使未授权用户读取项目信息的问题。</li>
+                    <li>修复接口模拟服务在匹配部分请求时可能耗尽服务资源、导致服务不可用的问题。</li>
+                </ul>
+
+                <h3>6. 稳定性与依赖升级</h3>
+                <ul>
+                    <li>修复异步导出任务完成或取消后工作线程未释放的问题。</li>
+                    <li>升级接口测试使用的数据解析组件。</li>
+                    <li>升级 Spring Boot 版本及部分第三方依赖 JAR 包版本。</li>
+                    <li>升级前端国际化相关依赖组件。</li>
+                    <li>升级 Helm Chart 中相关基础镜像。</li>
+                </ul>
+
+                <h2>三、修复方案</h2>
+                <p>本次漏洞已在 <span class="version-tag">v3.6.11-lts</span> 版本中全部修复。请用户尽快升级：</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>项目</th>
+                            <th>说明</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>目标版本</td>
+                            <td>v3.6.11-lts（LTS 长期支持版本）</td>
+                        </tr>
+                        <tr>
+                            <td>升级方式</td>
+                            <td>参考官方文档中的离线安装 / 升级章节，使用最新安装包进行升级</td>
+                        </tr>
+                        <tr>
+                            <td>升级前准备</td>
+                            <td>建议提前备份数据库与配置文件</td>
+                        </tr>
+                        <tr>
+                            <td>升级后建议</td>
+                            <td>修改默认密钥、重置相关令牌，并核查系统访问地址配置</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>升级请参考官方文档：<a href="https://metersphere.io/docs/v3.x/installation/offline_installation/" target="_blank">离线安装与升级指南</a></p>
+
+                <h2>四、参考资料</h2>
+                <ul>
+                    <li><a href="https://github.com/metersphere/metersphere/releases/tag/v3.6.11-lts" target="_blank">v3.6.11-lts Release Notes</a></li>
+                    <li><a href="https://github.com/metersphere/metersphere/security" target="_blank">MeterSphere 安全公告</a></li>
+                </ul>
+
+                <blockquote>
+                    飞致云始终将产品安全放在首位。如您在使用过程中发现任何安全问题，欢迎通过官方渠道反馈，我们将第一时间响应与处理。感谢您的理解与支持！
+                </blockquote>
+            </div>
+            <div class="blog-source-link">
+                <a href="https://github.com/metersphere/metersphere/releases/tag/v3.6.11-lts" target="_blank">查看 v3.6.11-lts 发布说明 →</a>
+                <a href="https://metersphere.io/docs/v3.x/installation/offline_installation/" target="_blank">查看升级文档 →</a>
+            </div>
+        </article>
+    </body>
+</html>
