@@ -288,6 +288,7 @@
                   <p class="mx-auto mb-8 max-w-3xl text-lg leading-relaxed text-slate-600">
                     MaxKB 与 n8n 的差异，不在于谁“功能更多”，而在于建设重点不同。一个更适合把 AI
                     直接落到知识服务和业务协作中，一个更适合把 AI 作为自动化流程里的能力节点。
+                    MaxKB 已发布 V3 版本：新增智能体门户与门户级 MCP，既能独立承载知识服务，也能作为自动化流程里的知识与智能体节点。
                   </p>
                   <div class="flex flex-col justify-center gap-4 sm:flex-row">
                     <a
@@ -298,6 +299,10 @@
                       href="/maxkb-vs-n8n#matrix"
                       class="inline-flex items-center justify-center rounded-xl border border-slate-200 bg-white px-6 py-3 text-sm font-semibold text-slate-700 shadow-sm transition-all duration-200 hover:border-primary/30 hover:text-primary"
                       >查看详细矩阵</a
+                    ><a
+                      href="/maxkb-vs-n8n#v3"
+                      class="inline-flex items-center justify-center rounded-xl border border-slate-200 bg-white px-6 py-3 text-sm font-semibold text-slate-700 shadow-sm transition-all duration-200 hover:border-primary/30 hover:text-primary"
+                      >V3 平台能力</a
                     >
                   </div>
                 </header>
@@ -566,7 +571,70 @@
                     </div>
                   </div>
                 </section>
-                <section
+                                <section id="v3" class="scroll-mt-24">
+                  <div
+                    class="rounded-[32px] border border-slate-200/80 bg-white p-6 shadow-[0_20px_80px_rgba(15,23,42,0.08)] sm:p-8"
+                  >
+                    <div class="mb-4 flex flex-wrap items-center gap-3">
+                      <span
+                        class="rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-primary"
+                        >MaxKB V3</span
+                      >
+                      <h2 class="text-2xl font-bold text-slate-900">六项平台级能力：从知识库工具到企业级智能体平台</h2>
+                    </div>
+                    <p class="mb-8 leading-7 text-slate-600">
+                      V3 版本把 MaxKB 从“知识库工具”升级为“平台级产品”：一个入口访问全部授权智能体，一套接口把知识库开放给所有业务系统。对 n8n 而言，V3 提供的是可被编排的知识与智能体能力：既能独立服务员工与客户，也能作为自动化流程中的一环。
+                    </p>
+                    <div class="grid grid-cols-1 gap-5 md:grid-cols-2">
+                        <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-6">
+                          <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-primary/10 text-primary">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-image h-5 w-5"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg>
+                          </div>
+                          <h3 class="text-lg font-bold text-slate-900">多模态知识库</h3>
+                          <p class="mt-3 text-sm leading-7 text-slate-600">图片和文档一样都是知识库资料：统一入库、统一索引，支持以图搜图、文搜图、图文混搜，召回测试升级为图文混合模式。</p>
+                        </div>
+                        <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-6">
+                          <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-primary/10 text-primary">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plug h-5 w-5"><path d="M12 22v-5"></path><path d="M9 8V2"></path><path d="M15 8V2"></path><path d="M18 8v4a6 6 0 0 1-12 0V8z"></path></svg>
+                          </div>
+                          <h3 class="text-lg font-bold text-slate-900">知识库开放检索</h3>
+                          <p class="mt-3 text-sm leading-7 text-slate-600">通过 REST API 与 MCP 两种方式对外开放，WorkBuddy、千问办公、豆包工作等 AI 工具可直接检索企业知识；支持增量、替换、完整三种定时同步方式。</p>
+                        </div>
+                        <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-6">
+                          <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-primary/10 text-primary">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wand h-5 w-5"><path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72"></path><path d="m14 7 3 3"></path><path d="M5 6v4"></path><path d="M19 14v4"></path><path d="M10 2v2"></path><path d="M7 8H3"></path><path d="M21 16h-4"></path><path d="M11 3H9"></path></svg>
+                          </div>
+                          <h3 class="text-lg font-bold text-slate-900">AI 生成工作流</h3>
+                          <p class="mt-3 text-sm leading-7 text-slate-600">用自然语言描述需求即可生成能跑通、可调整的工作流，已有工作流可交给 AI 优化；新增 LLM 节点支持工具声明与动态决策，指定回复节点可输出文本、HTML、文件、图表等格式。</p>
+                        </div>
+                        <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-6">
+                          <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-primary/10 text-primary">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-grid h-5 w-5"><rect width="7" height="7" x="3" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="14" rx="1"></rect><rect width="7" height="7" x="3" y="14" rx="1"></rect></svg>
+                          </div>
+                          <h3 class="text-lg font-bold text-slate-900">智能体门户与门户级 MCP</h3>
+                          <p class="mt-3 text-sm leading-7 text-slate-600">统一入口访问全部已授权智能体；智能体对话与知识库检索开放为两个门户级 MCP 服务，凭对话用户 API Key 接入，工具清单按用户授权动态生成。</p>
+                        </div>
+                        <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-6">
+                          <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-primary/10 text-primary">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users h-5 w-5"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                          </div>
+                          <h3 class="text-lg font-bold text-slate-900">用户组与用量管控</h3>
+                          <p class="mt-3 text-sm leading-7 text-slate-600">新增用户组，按组批量授权、成员自动加入即继承授权；支持 LDAP、钉钉、飞书、企业微信与本地文件导入用户，并可同时分配角色与用户组；对话用户可设置 Tokens 配额。</p>
+                        </div>
+                        <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-6">
+                          <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-primary/10 text-primary">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-monitor h-5 w-5"><rect width="20" height="14" x="2" y="3" rx="2"></rect><line x1="8" x2="16" y1="21" y2="21"></line><line x1="12" x2="12" y1="17" y2="21"></line></svg>
+                          </div>
+                          <h3 class="text-lg font-bold text-slate-900">全新交互界面</h3>
+                          <p class="mt-3 text-sm leading-7 text-slate-600">前端页面全面重构，操作路径与视觉体验同步升级，也为后续能力扩展打好底座。</p>
+                        </div>
+                    </div>
+                    <p class="mt-6 rounded-2xl bg-slate-50/80 p-4 text-sm leading-6 text-slate-600">
+                      <span class="font-semibold text-slate-900">选型提示：</span>如果 n8n 负责跨系统流程编排，MaxKB V3 可以作为流程里的知识层与智能体层，通过门户级 MCP 或 REST API 被 n8n 当作节点调用。
+                    </p>
+                  </div>
+                </section>
+<section
                   class="rounded-[32px] border border-slate-200/80 bg-white p-6 shadow-[0_20px_80px_rgba(15,23,42,0.08)] sm:p-8"
                 >
                   <h2 class="mb-3 text-2xl font-bold text-slate-900">部分 MaxKB 落地客户与组织</h2>
@@ -945,7 +1013,7 @@
                               <path d="M20 6 9 17l-5-5"></path>
                             </svg>
                           </div>
-                          <span>支持 RBAC、SSO、企业扫码登录、对话用户组授权、操作日志与多租户。</span>
+                          <span>支持 RBAC、SSO、企业扫码登录、用户组批量授权、Tokens 配额、操作日志与多租户。</span>
                         </li>
                         <li class="flex items-start space-x-3 leading-7">
                           <div
@@ -1068,7 +1136,7 @@
                   <div class="mb-8 text-center">
                     <h2 class="mb-3 text-3xl font-bold text-slate-900">详细对比矩阵</h2>
                     <p class="mx-auto max-w-3xl text-slate-600">
-                      切换不同视角，分别看落地能力、商业支持和治理深度，这三点通常最能决定企业项目是否能顺利推进。
+                      切换不同视角，分别看落地能力、商业支持和治理深度，再用「平台能力」逐项核对 V3 的具体功能差异。
                     </p>
                   </div>
                   <div
@@ -1099,6 +1167,14 @@
                         class="px-5 py-4 text-sm font-semibold transition-colors bg-white text-slate-600 hover:bg-slate-50 hover:text-slate-900"
                       >
                         治理能力
+                      </button><button
+                        type="button"
+                        role="tab"
+                        data-static-tab="capability"
+                        aria-selected="false"
+                        class="px-5 py-4 text-sm font-semibold transition-colors bg-white text-slate-600 hover:bg-slate-50 hover:text-slate-900"
+                      >
+                        平台能力
                       </button>
                     </div>
                     <div class="p-6 md:p-8">
@@ -1148,7 +1224,7 @@
                           <div class="rounded-2xl border border-primary/15 bg-primary/[0.04] p-6">
                             <h3 class="mb-3 text-xl font-bold text-slate-900">MaxKB 的治理能力</h3>
                             <p class="text-slate-700 leading-7">
-                              围绕企业组织协作构建了更完整的治理能力，尤其适合需要区分系统角色、业务角色、对话用户和多租户边界的环境。
+                              V3 新增用户组批量授权与对话用户 Tokens 配额，可围绕系统角色、业务角色、对话用户和多租户边界构建更完整的治理闭环。
                             </p>
                           </div>
                           <div class="rounded-2xl border border-slate-200 bg-slate-50/80 p-6">
@@ -1159,6 +1235,32 @@
                           </div>
                         </div>
                       </div>
+                      <div role="tabpanel" data-static-tab-panel="capability" hidden>
+                        <p class="mb-6 leading-7 text-slate-600">两者的能力分布在不同层：MaxKB 在知识与智能体层，n8n 在流程与集成层。下表按层对照。</p>
+                        <div class="overflow-x-auto">
+                          <table class="cmp-table">
+                            <thead>
+                              <tr>
+                                <th scope="col">对比维度</th>
+                                <th scope="col">MaxKB V3</th>
+                                <th scope="col">n8n</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                          <tr><td>知识库形态</td><td data-label="MaxKB V3">文档与图片统一入库与索引，内置 RAG 检索、引用与召回测试</td><td data-label="n8n">知识库不是核心能力，通常通过节点连接外部存储或向量库</td></tr>
+                          <tr><td>对外开放</td><td data-label="MaxKB V3">REST API + MCP，并提供门户级 MCP 服务</td><td data-label="n8n">强项在 API 连接、自定义节点与 Webhook 编排</td></tr>
+                          <tr><td>工作流编排</td><td data-label="MaxKB V3">业务导向的可视化工作流，支持 AI 生成/优化与 LLM 节点</td><td data-label="n8n">自动化流程编排成熟，节点生态与系统连接更丰富</td></tr>
+                          <tr><td>使用入口</td><td data-label="MaxKB V3">智能体门户统一入口，员工与对话用户直接使用</td><td data-label="n8n">以流程触发与自动化任务为中心</td></tr>
+                          <tr><td>权限与用量</td><td data-label="MaxKB V3">用户组批量授权 + 对话用户 Tokens 配额</td><td data-label="n8n">流程协作与执行管理为主，前台用户治理需单独评估</td></tr>
+                          <tr><td>定位差异</td><td data-label="MaxKB V3">面向业务使用者的知识服务与智能体平台</td><td data-label="n8n">面向技术团队的自动化与系统集成平台</td></tr>
+                            </tbody>
+                          </table>
+                        </div>
+                        <p class="mt-4 text-xs leading-6 text-slate-500">
+                          对比信息依据各产品公开文档与 MaxKB V3（2026 年 12 月）整理，竞品能力请以其官方最新版本文档为准。
+                        </p>
+                      </div>
+
                     </div>
                   </div>
                 </section>
@@ -1167,6 +1269,22 @@
                 >
                   <h2 class="mb-4 text-2xl font-bold text-slate-900">常见问题</h2>
                   <div class="space-y-4">
+                    <details class="rounded-2xl border border-slate-200 bg-slate-50/60 p-5">
+                      <summary class="cursor-pointer pr-8 font-semibold text-slate-900">
+                        MaxKB V3 相比之前的版本，最大的变化是什么？
+                      </summary>
+                      <p class="mt-3 leading-7 text-slate-600">
+                        V3 把 MaxKB 从知识库工具升级为平台级产品：知识库走向多模态并通过 REST API 与 MCP 对外开放，工作流支持 AI 自动生成，新增智能体门户与两个门户级 MCP 服务，同时补齐用户组授权与 Tokens 配额。
+                      </p>
+                    </details>
+                    <details class="rounded-2xl border border-slate-200 bg-slate-50/60 p-5">
+                      <summary class="cursor-pointer pr-8 font-semibold text-slate-900">
+                        n8n 里也能调用大模型，为什么还需要 MaxKB？
+                      </summary>
+                      <p class="mt-3 leading-7 text-slate-600">
+                        n8n 解决的是流程怎么串起来，MaxKB 解决的是知识与智能体怎么被员工、客户和流程使用。MaxKB V3 的门户级 MCP 与 REST API 可以被 n8n 当作节点调用，两者是组合关系，不是二选一。
+                      </p>
+                    </details>
                     <details class="rounded-2xl border border-slate-200 bg-slate-50/60 p-5">
                       <summary class="cursor-pointer pr-8 font-semibold text-slate-900">
                         MaxKB 和 n8n 最大的区别是什么？
