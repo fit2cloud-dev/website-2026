@@ -80,14 +80,14 @@
         <meta property="og:description" content="关注 JumpServer 版本发布、功能更新、实践教程与社区动态，及时了解开源堡垒机的能力演进与使用场景。" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.jumpserver.org/blog.html" />
-        <meta property="og:image" content="https://www.jumpserver.org/images/blog/skills-20260327/cover.jpg" />
+        <meta property="og:image" content="https://www.jumpserver.org/images/blog/skills-20260327/cover.webp" />
         <meta property="og:image:alt" content="JumpServer 产品动态 - 开源堡垒机资讯与实践" />
         <meta property="og:locale" content="zh_CN" />
         <meta property="og:locale:alternate" content="en" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="JumpServer 产品动态 - 开源堡垒机资讯与实践" />
         <meta name="twitter:description" content="关注 JumpServer 版本发布、功能更新、实践教程与社区动态，及时了解开源堡垒机的能力演进与使用场景。" />
-        <meta name="twitter:image" content="https://www.jumpserver.org/images/blog/skills-20260327/cover.jpg" />
+        <meta name="twitter:image" content="https://www.jumpserver.org/images/blog/skills-20260327/cover.webp" />
         <meta name="twitter:image:alt" content="JumpServer 产品动态 - 开源堡垒机资讯与实践" />
         <script type="application/ld+json">
             {
@@ -263,7 +263,7 @@
                         <p class="de-blog-lead">关注 JumpServer 版本发布、功能更新、实践教程与社区动态，及时了解开源堡垒机的能力演进与使用场景。</p>
                     </div>
                     <div class="de-blog-stats" aria-label="JumpServer 产品动态统计">
-                        <div><strong>187</strong><span>本地文章</span></div>
+                        <div><strong data-blog-count>192</strong><span>收录文章</span></div>
                         <div><strong>2026</strong><span>最新动态</span></div>
                         <div><strong>2018</strong><span>起始年份</span></div>
                     </div>
@@ -2099,11 +2099,11 @@
                 <div class="row justify-content-between align-items-top">
                     <div class="col-lg-4 col-md-3 order-1 order-md-2 text-center mt-3">
                         <h4 class="page-title">技术交流群</h4>
-                        <img src="https://download.jumpserver.org/images/wecom-group.jpeg" width="134" height="135" alt="JumpServer Logo" style="margin-top: 20px" decoding="async" />
+                        <img src="https://download.jumpserver.org/images/wecom-group.jpeg" width="134" height="135" alt="JumpServer 技术交流群二维码" style="margin-top: 20px" decoding="async" loading="lazy" />
                     </div>
                     <div class="col-lg-4 col-md-3 order-1 order-md-2 text-center mt-3">
                         <h4 class="page-title">购买咨询</h4>
-                        <img src="./images/wechat-customer.webp" width="134" height="135" alt="JumpServer 购买咨询二维码" style="margin-top: 20px" decoding="async" />
+                        <img src="./images/wechat-customer.webp" width="134" height="135" alt="JumpServer 购买咨询二维码" style="margin-top: 20px" decoding="async" loading="lazy" />
                     </div>
                     <div class="col-lg-4 col-md-3 order-1 order-md-2">
                         <div class="title-heading ml-lg-4">
@@ -2262,6 +2262,7 @@
                 var cards = Array.prototype.slice.call(document.querySelectorAll('[data-blog-card]'));
                 var pagination = document.querySelector('[data-blog-pagination]');
                 if (!cards.length || !pagination) return;
+                document.querySelector('[data-blog-count]').textContent = cards.length;
                 var totalPages = Math.ceil(cards.length / pageSize);
                 var currentPage = 1;
                 function setPage(page, shouldScroll) {

@@ -222,7 +222,7 @@
 
         if (
             hrefLower.indexOf('offline_install') !== -1 ||
-            (link.classList.contains('menu-btn') && text.indexOf('下载') !== -1)
+            hrefLower === 'https://community.fit2cloud.com/#/products/jumpserver/downloads'
         ) {
             trackEvent('file_download', {
                 file_name: 'JumpServer',

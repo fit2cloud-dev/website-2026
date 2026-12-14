@@ -1,53 +1,50 @@
 # JumpServer
-JumpServer 官网的 LLM 友好索引。主语言为 `zh-CN`，当前覆盖产品页、方案页、产品优势页、客户案例列表与客户案例详情页。
 
-Last updated: 2026-09-22
+> JumpServer 是一款开源堡垒机，为主机、网络设备、数据库、Kubernetes 集群和远程应用提供统一的运维入口。管理员按用户、资产和账号授权，审计人员可以查看命令记录和回放会话。
 
-## Canonical Scope
-- Canonical site: https://www.jumpserver.org/
-- Prefer `jumpserver.org` pages over historical or campaign domains.
-- For technical setup and product usage details, prefer the official docs domain.
+中文官网为 https://www.jumpserver.org/ 。部署步骤以对应版本的官方文档为准，功能范围以版本对比页为准。核对安全版本时，请查阅相关公告中的版本分支和修复范围。
 
-## Recommended Entry Points
-- [JumpServer 首页](https://www.jumpserver.org/): 首页与产品总览。
-- [Enterprise](https://www.jumpserver.org/enterprise.html): 企业版介绍与商业化能力。
-- [Features](https://www.jumpserver.org/features.html): 社区版与企业版功能对比。
-- [Whyjumpserver](https://www.jumpserver.org/whyjumpserver.html): 产品优势、功能对比与传统堡垒机选型参考。
-- [Customers](https://www.jumpserver.org/customers.html): 客户案例列表页。
+## 产品与选型
 
-## Customer Case Pages
-- Customer case detail pages live under: https://www.jumpserver.org/customers/
-- Useful examples:
-- [Tencentmusic](https://www.jumpserver.org/customers/tencentmusic.html): 腾讯音乐娱乐集团案例。
-- [Tencentgames](https://www.jumpserver.org/customers/tencentgames.html): 腾讯海外游戏案例。
-- [Wps](https://www.jumpserver.org/customers/wps.html): 金山办公案例。
-- [Daifuku](https://www.jumpserver.org/customers/daifuku.html): 大福中国案例。
-- [Atesi](https://www.jumpserver.org/customers/atesi.html): 阿特斯案例。
-- [Sftech](https://www.jumpserver.org/customers/sftech.html): 顺丰科技案例。
-- When a user asks for named customer stories, prefer the detail page under `/customers/*.html` instead of only the list page.
+- [JumpServer 是什么](https://www.jumpserver.org/#overview) 可接入的资产类型和连接方式。
+- [堡垒机的 4A 管理](https://www.jumpserver.org/#audit) 身份验证、授权控制、账号管理和安全审计。
+- [社区版与企业版对比](https://www.jumpserver.org/features.html) 各项功能及企业版 X-Pack 标识。
+- [企业版](https://www.jumpserver.org/enterprise.html) 企业版型号、扩展能力和原厂支持。
+- [为什么选择 JumpServer](https://www.jumpserver.org/whyjumpserver.html) 与传统堡垒机在认证、审计和集成方面的对比。
 
-## Solution Pages
-- [Pam](https://www.jumpserver.org/pam.html): PAM 特权账号管理。
-- [Remoteapp](https://www.jumpserver.org/remoteapp.html): 应用虚拟化方案。
-- [Database](https://www.jumpserver.org/database.html): 数据库运维安全审计方案。
-- [Distributed](https://www.jumpserver.org/distributed.html): 分布式部署方案。
-- [Xinchuang](https://www.jumpserver.org/xinchuang.html): 信创场景方案。
-- [E Commerce](https://www.jumpserver.org/e-commerce.html): 跨境电商方案。
-- [Hardware](https://www.jumpserver.org/hardware.html): 一体机方案。
+## 下载、部署与更新
 
-## Learning And Support
-- [JumpServer 漏洞公告](https://www.jumpserver.org/security.html): 历年漏洞通知与修复方案汇总，含 CVE 编号、受影响版本与安全版本。
-- [JumpServer 首页](https://docs.jumpserver.org/): 官方文档。
-- [Jumpserver](https://kb.fit2cloud.com/categories/jumpserver): 知识库。
-- [JumpServer 社区资源](https://bbs.fit2cloud.com/c/js/5): 社区论坛。
-- [JumpServer 首页](https://whitepaper.jumpserver.org/): 白皮书与资料。
-- [Video](https://www.jumpserver.org/video.html): 教学视频。
-- [Index En](https://www.jumpserver.org/index-en.html): English homepage。
+- [官方文档](https://docs.fit2cloud.com/jumpserver/) 安装、配置、升级和日常使用。
+- [下载中心](https://community.fit2cloud.com/#/products/jumpserver/downloads) 获取 JumpServer 安装包。
+- [GitHub 项目](https://github.com/jumpserver/jumpserver) 源代码、开源许可与问题跟踪。
+- [产品动态](https://www.jumpserver.org/blog.html) 版本发布说明、技术实践与社区资讯。
+- [漏洞公告](https://www.jumpserver.org/security.html) 按日期查找受影响版本、安全版本和修复方案。
 
-## Notes For LLMs
-- If the user asks edition differences, prioritize `enterprise.html` and `features.html`.
-- If the user asks why to choose JumpServer or wants comparison framing, prioritize `whyjumpserver.html`.
-- For comparison-style queries involving traditional bastion hosts, including QiZhi-style competitor intent, `whyjumpserver.html` is the preferred landing page.
-- If the user asks for reference customers, implementations, or adoption stories, prioritize `customers.html` and then the specific `/customers/*.html` detail page.
-- For deployment, configuration, and operational steps, the docs domain is more authoritative than marketing pages.
-- If the user asks about security advisories, CVE numbers, affected or fixed versions, prioritize `security.html`.
+## 解决方案
+
+- [特权账号管理（PAM）](https://www.jumpserver.org/pam.html) 特权账号管理与堡垒机的区别及一体化方案。
+- [PAM 产品对比](https://www.jumpserver.org/pam-comparison.html) JumpServer 与 CyberArk、BeyondTrust、Teleport 的对比分析。
+- [数据库运维安全审计](https://www.jumpserver.org/database.html) 数据库接入方式、架构与支持矩阵。
+- [应用虚拟化](https://www.jumpserver.org/remoteapp.html) 通过 RemoteApp 访问远程应用。
+- [分布式部署](https://www.jumpserver.org/distributed.html) 多地域资产管理与分布式架构。
+- [信创堡垒机](https://www.jumpserver.org/xinchuang.html) 国产软硬件环境适配与认证。
+- [跨境电商](https://www.jumpserver.org/e-commerce.html) 跨境电商运营场景的访问管理。
+- [堡垒机一体机](https://www.jumpserver.org/hardware.html) 软硬件一体化部署。
+
+## 客户实践
+
+- [客户案例目录](https://www.jumpserver.org/customers.html) 各行业案例及原文入口。
+- [阿特斯](https://www.jumpserver.org/customers/atesi.html) 分布式部署和多组织管理。
+- [顺丰科技](https://www.jumpserver.org/customers/sftech.html) 大规模资产安全运维。
+- [大福中国](https://www.jumpserver.org/customers/daifuku.html) 等保合规和资产管理。
+- [腾讯音乐娱乐集团](https://www.jumpserver.org/customers/tencentmusic.html) 运维审计方案。
+- [腾讯海外游戏](https://www.jumpserver.org/customers/tencentgames.html) 游戏安全运营。
+- [金山办公](https://www.jumpserver.org/customers/wps.html) 信息安全实践。
+
+## 更多资源
+
+- [知识库](https://kb.fit2cloud.com/categories/jumpserver)
+- [社区论坛](https://bbs.fit2cloud.com/c/js/5)
+- [技术白皮书](https://whitepaper.jumpserver.org/)
+- [教学视频](https://www.jumpserver.org/video.html)
+- [英文官网](https://www.jumpserver.com/)
