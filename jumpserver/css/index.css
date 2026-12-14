@@ -291,8 +291,7 @@ h6,
     font-size: 21px;
 }
 
-.asset-access-card .page-title a,
-.js-home-advantages .section-title a {
+.asset-access-card .page-title a {
     color: #087561 !important;
 }
 
@@ -1394,6 +1393,7 @@ a:focus {
     font-size: 18px;
     margin: 22px 0 32px;
     word-break: keep-all;
+    overflow-wrap: anywhere;
     text-wrap: balance;
 }
 
@@ -1541,11 +1541,15 @@ a:focus {
 
 .js-home-what,
 .js-home-4a,
+.js-home-ai,
+.whyjumpserver-page #overview,
+.whyjumpserver-page #features,
 #contact {
     scroll-margin-top: 122px;
 }
 
-.js-home-what .section-title p {
+.js-home-what .section-title p,
+.js-home-ai .section-title p {
     text-wrap: balance;
 }
 
@@ -1576,6 +1580,9 @@ a:focus {
 @media (max-width: 767px) {
     .js-home-what,
     .js-home-4a,
+    .js-home-ai,
+    .whyjumpserver-page #overview,
+    .whyjumpserver-page #features,
     #contact {
         scroll-margin-top: 84px;
     }
@@ -2620,6 +2627,7 @@ a:focus {
 
 .js-home-what .section-title p,
 .js-home-4a .section-title p,
+.js-home-ai .section-title p,
 .js-case-section .section-title p {
     color: #526783 !important;
     font-weight: 500;
@@ -2835,23 +2843,28 @@ a:focus {
     overflow: hidden;
 }
 
-.js-home-ai .section-title p {
-    color: #526783 !important;
-    font-weight: 500;
+@media (max-width: 359px) {
+    .js-home-ai {
+        --js-font-section-title: 22px;
+    }
 }
 
 .js-ai-shot {
-    margin: 46px 0 0;
-    text-align: center;
+    margin: clamp(12px, 3vw, 36px) auto 0;
+    max-width: 1100px;
+}
+
+.js-ai-shot a {
+    display: block;
+    cursor: zoom-in;
 }
 
 .js-ai-shot img {
     display: block;
     height: auto;
-    margin: 0 auto;
-    max-width: 1100px;
     width: 100%;
-    filter: drop-shadow(0 26px 56px rgba(16, 32, 60, 0.22));
+    border-radius: 10px;
+    box-shadow: 0 16px 36px rgba(16, 32, 60, 0.16);
 }
 
 .js-founder-section {
@@ -4610,6 +4623,45 @@ th,
     white-space: nowrap;
 }
 
+/* A row below a spanning label can start with the feature description. */
+.js-feature-table td:only-child {
+    white-space: normal;
+}
+
+@media (max-width: 767px) {
+    .js-feature-table tbody {
+        min-width: 0;
+        table-layout: fixed;
+    }
+
+    .js-feature-table td {
+        padding: 12px 6px;
+        overflow-wrap: anywhere;
+    }
+
+    .js-feature-table td:first-child {
+        white-space: normal;
+    }
+
+    .js-feature-table td .title {
+        font-size: 14px;
+        text-wrap: balance;
+    }
+
+    .js-feature-table td.js-title-bg {
+        width: clamp(48px, 14vw, 82px);
+        padding-inline: 4px;
+    }
+
+    .js-feature-table .js-title-bg + td {
+        width: clamp(94px, 26vw, 126px);
+    }
+
+    .js-feature-table .js-title-bg .title + .title {
+        display: none;
+    }
+}
+
 .text-light,
 .text-white,
 .title-dark,
@@ -5227,10 +5279,11 @@ a:focus {
     line-height: 1.45 !important;
 }
 
-/* Homepage: asset, advantage and 4A section redesign */
+/* Homepage: asset, advantage, 4A and AI sections */
 .js-home-what,
 .js-home-advantages,
-.js-home-4a {
+.js-home-4a,
+.js-home-ai {
     isolation: isolate;
     padding: 78px 0;
     position: relative;
@@ -5238,13 +5291,15 @@ a:focus {
 
 .js-home-what .container,
 .js-home-advantages .container,
-.js-home-4a .container {
+.js-home-4a .container,
+.js-home-ai .container {
     max-width: 1120px;
 }
 
 .js-home-what .section-title,
 .js-home-advantages .section-title,
-.js-home-4a .section-title {
+.js-home-4a .section-title,
+.js-home-ai .section-title {
     margin-left: auto;
     margin-right: auto;
     max-width: 720px;
@@ -5363,7 +5418,8 @@ a:focus {
 @media (max-width: 991px) {
     .js-home-what,
     .js-home-advantages,
-    .js-home-4a {
+    .js-home-4a,
+    .js-home-ai {
         padding: 64px 0;
     }
 
@@ -5407,7 +5463,8 @@ a:focus {
 @media (max-width: 767px) {
     .js-home-what,
     .js-home-advantages,
-    .js-home-4a {
+    .js-home-4a,
+    .js-home-ai {
         max-width: 100vw;
         overflow-x: hidden;
         padding: 54px 0;
@@ -5415,19 +5472,22 @@ a:focus {
 
     .js-home-what .container,
     .js-home-advantages .container,
-    .js-home-4a .container {
+    .js-home-4a .container,
+    .js-home-ai .container {
         max-width: 100vw;
     }
 
     .js-home-what .section-title,
     .js-home-advantages .section-title,
-    .js-home-4a .section-title {
+    .js-home-4a .section-title,
+    .js-home-ai .section-title {
         max-width: calc(100vw - 32px);
     }
 
     .js-home-what .section-title p,
     .js-home-advantages .section-title p,
-    .js-home-4a .section-title p {
+    .js-home-4a .section-title p,
+    .js-home-ai .section-title p {
         display: block;
         margin-left: auto;
         margin-right: auto;
@@ -5511,7 +5571,8 @@ a:focus {
     .js-4a-card p,
     .js-home-what .section-title p,
     .js-home-advantages .section-title p,
-    .js-home-4a .section-title p {
+    .js-home-4a .section-title p,
+    .js-home-ai .section-title p {
         max-width: 100%;
         overflow-wrap: anywhere;
         white-space: normal !important;
@@ -5795,5 +5856,4 @@ a:focus {
     .js-twinstar-item :is(h3, h4) {
         font-size: 18px;
     }
-}
 }
