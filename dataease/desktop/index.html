@@ -11,6 +11,7 @@
         <meta name="format-detection" content="telephone=no" />
         <meta name="keywords" content="DataEase 桌面版, 免费桌面 BI, 本地数据分析, 桌面数据可视化, Power BI 替代, BI 桌面工具" />
         <link rel="shortcut icon" href="./images/favicon.ico" />
+        <link rel="preload" as="image" href="./images/banner-bg.svg" fetchpriority="high" />
         <link href="./css/bootstrap.min.css" rel="stylesheet" type="text/css" />
         <link href="./css/index.css" rel="stylesheet" type="text/css" />
         <link href="./css/style.css" rel="stylesheet" type="text/css" />
@@ -53,7 +54,7 @@
         <meta name="twitter:image" content="https://dataease.cn/desktop/images/dataease.png" />
         <meta name="twitter:image:alt" content="DataEase 桌面版" />
         <script type="application/ld+json">
-            [
+            { "@context": "https://schema.org", "@graph": [
                 {
                     "@type": "Organization",
                     "@id": "https://fit2cloud.com/#organization",
@@ -81,7 +82,7 @@
                     "publisher": { "@id": "https://fit2cloud.com/#organization" },
                     "breadcrumb": { "@id": "https://dataease.cn/desktop/index.html#breadcrumb" }
                 }
-            ]
+            ] }
         </script>
         <!-- SEO Enhancements End -->
     </head>
@@ -121,7 +122,7 @@
                     <div class="row justify-content-center">
                         <div class="col-lg-12 text-center">
                             <div class="page-next-level">
-                                <h1 class="title-heading">DataEase 桌面版 <img decoding="async" loading="eager" style="height: 36px" src="./images/free.png" /></h1>
+                                <h1 class="title-heading">DataEase 桌面版 <img decoding="async" width="36" height="36" alt="免费" src="./images/free.png" /></h1>
                                 <div class="mt-4">
                                     <p>人人可用的 BI 工具，更符合国人使用习惯的数据可视化分析工具，数据大屏开发神器！</p>
                                 </div>
@@ -164,7 +165,7 @@
                                         <li data-target="#carouselExampleControls" data-slide-to="0" class="active"></li>
                                     </ol>
                                     <div class="carousel-inner" id="viewer">
-                                        <div class="carousel-item align-items-center active"><img decoding="async" loading="eager" src="./images/dataease.png" alt="DataEase Logo" class="img-fluid shadow rounded" style="z-index: 0" /></div>
+                                        <div class="carousel-item align-items-center active"><img decoding="async" src="./images/dataease.webp" width="3426" height="2166" alt="DataEase 桌面版界面预览" class="img-fluid shadow rounded" style="z-index: 0" /></div>
                                     </div>
                                 </div>
                             </div>
@@ -182,7 +183,7 @@
                                 <p class="text-muted">支持 OLTP、OLAP、数据仓库、数据湖、数据文件 和 API 接口等各种主流的数据源</p>
                             </div>
                         </div>
-                        <div class="col-lg-5 col-md-6 order-1 order-md-2"><img decoding="async" loading="eager" src="images/item1.svg" alt="" height="300" /></div>
+                        <div class="col-lg-5 col-md-6 order-1 order-md-2"><img decoding="async" loading="lazy" src="images/item1.svg" alt="" class="img-fluid" width="360" height="300" /></div>
                     </div>
                 </div>
             </section>
@@ -190,7 +191,7 @@
             <section class="section">
                 <div class="container">
                     <div class="row align-items-center">
-                        <div class="col-lg-5 col-md-5 mr-5"><img decoding="async" loading="eager" src="images/item2.svg" alt="" height="300" /></div>
+                        <div class="col-lg-5 col-md-5 mr-5"><img decoding="async" loading="lazy" src="images/item2.svg" alt="" class="img-fluid" width="360" height="300" /></div>
                         <div class="col-lg-6 col-md-6 mt-4 mt-sm-0 pt-2 pt-sm-0">
                             <div class="section-title ms-lg-5">
                                 <h3 class="title mb-4">丰富的图表支持</h3>
@@ -210,7 +211,7 @@
                                 <p class="text-muted">200+ 高质量大屏模板，覆盖制造、零售电商、银行金融、医药健康、交通物流等各行各业</p>
                             </div>
                         </div>
-                        <div class="col-lg-5 col-md-6 order-1 order-md-2"><img decoding="async" loading="eager" src="images/item3.svg" alt="" height="300" /></div>
+                        <div class="col-lg-5 col-md-6 order-1 order-md-2"><img decoding="async" loading="lazy" src="images/item3.svg" alt="" class="img-fluid" width="360" height="300" /></div>
                     </div>
                 </div>
             </section>
@@ -221,7 +222,6 @@
                         <div class="name">FIT2CLOUD 飞致云</div>
                         <div class="links">
                             <a class="nav-item" href="https://fit2cloud.com/dataease/download/introduce-dataease_2026.pdf" target="_blank" rel="noopener noreferrer">产品 PPT 材料</a>
-                            <a class="nav-item" href="https://fit2cloud.com/dataease/download/introduce-dataease_2026.pdf" target="_blank" rel="noopener noreferrer">产品 PPT 材料</a>
                             <a class="nav-item" href="https://fit2cloud.com/about/index.html" target="_blank" rel="noopener noreferrer">关于飞致云</a>
                         </div>
                         <div class="social-links" aria-label="DataEase 社区入口">
@@ -231,7 +231,7 @@
                             <a href="https://community.fit2cloud.com/#/products/dataease/downloads" target="_blank" rel="noopener noreferrer" aria-label="免费下载"><i data-feather="download"></i></a>
                         </div>
                     </div>
-                    <div class="core_value">我们秉持“软件用起来才有价值，才有改进的机会”的核心价值观，向中国数字化团队交付被广泛验证、可信赖的开源软件。</div>
+                    <div class="core_value mw-100">我们秉持“软件用起来才有价值，才有改进的机会”的核心价值观，向中国数字化团队交付被广泛验证、可信赖的开源软件。</div>
                     <div class="line"></div>
                     <div class="license">
                         <p class="info"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">浙ICP备14038283号</a></p>
@@ -250,7 +250,7 @@
                     <i data-feather="x-circle" class="fea text-primary close-btn" id="wechat-customer-close"></i>
                     <div class="wechat-customer_title">技术交流群</div>
                     <div class="wechat-customer_content">
-                        <img decoding="async" loading="eager" src="../images/contact/wechat-group.jpg" alt="DataEase 微信咨询二维码" style="width: 100%" />
+                        <img decoding="async" loading="lazy" src="../images/contact/wechat-group.jpg" alt="DataEase 技术交流群二维码" style="width: 100%" />
                         <div class="text">
                             <svg class="icon" style="width: 1em; height: 1em; vertical-align: middle; fill: currentColor; overflow: hidden" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="3166">
                                 <path d="M928 544 96 544c-17.664 0-32-14.336-32-32s14.336-32 32-32l832 0c17.696 0 32 14.336 32 32S945.696 544 928 544zM832 928l-192 0c-17.696 0-32-14.304-32-32s14.304-32 32-32l192 0c17.664 0 32-14.336 32-32l0-160c0-17.696 14.304-32 32-32s32 14.304 32 32l0 160C928 884.928 884.928 928 832 928zM352 928 192 928c-52.928 0-96-43.072-96-96l0-160c0-17.696 14.336-32 32-32s32 14.304 32 32l0 160c0 17.664 14.368 32 32 32l160 0c17.664 0 32 14.304 32 32S369.664 928 352 928zM128 384c-17.664 0-32-14.336-32-32L96 192c0-52.928 43.072-96 96-96l160 0c17.664 0 32 14.336 32 32s-14.336 32-32 32L192 160C174.368 160 160 174.368 160 192l0 160C160 369.664 145.664 384 128 384zM896 384c-17.696 0-32-14.336-32-32L864 192c0-17.632-14.336-32-32-32l-192 0c-17.696 0-32-14.336-32-32s14.304-32 32-32l192 0c52.928 0 96 43.072 96 96l0 160C928 369.664 913.696 384 896 384z" fill="#272636" p-id="3167" ></path>

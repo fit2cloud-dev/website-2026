@@ -8,16 +8,16 @@
         <meta name="theme-color" content="#0a7be0" />
         <meta name="format-detection" content="telephone=no" />
         <title>DataEase 在线体验环境</title>
-        <meta name="description" content="体验 DataEase 在线演示环境，快速了解拖拽式分析、图表制作、仪表板搭建、数据大屏与分享协作等核心能力。" />
+        <meta name="description" content="在线体验 DataEase 社区版和嵌入式版，查看版本功能对比和 X-Pack 增强功能演示。" />
         <meta name="keywords" content="DataEase 在线体验, DataEase demo, 开源 BI 演示, BI 在线试用, 数据可视化体验, 仪表板演示, 自助分析" />
         <meta name="email" content="dataease@fit2cloud.com" />
         <link rel="shortcut icon" href="./images/logo/favicon.ico" />
         <link href="./css/bootstrap.min.css" rel="stylesheet" type="text/css" />
-        <link href="./css/materialdesignicons.min.css" rel="stylesheet" type="text/css" />
         <link rel="stylesheet" href="./css/mega.css" />
         <link href="./css/style.css" rel="stylesheet" type="text/css" id="theme-opt" />
         <link href="./css/colors/default.css" rel="stylesheet" id="color-opt" />
-        <link href="./css/index.css" rel="stylesheet" type="text/css" />
+        <link href="./css/index.css?v=20261214" rel="stylesheet" type="text/css" />
+        <link rel="preload" as="image" href="./images/banner/banner10.webp" type="image/webp" fetchpriority="high" />
         <!-- SEO Enhancements Start -->
         <meta name="author" content="FIT2CLOUD 飞致云" />
         <link rel="dns-prefetch" href="//www.googletagmanager.com" />
@@ -31,22 +31,22 @@
         <link rel="sitemap" type="application/xml" href="https://dataease.cn/sitemap.xml" />
         <meta property="og:site_name" content="DataEase" />
         <meta property="og:title" content="DataEase 在线体验环境" />
-        <meta property="og:description" content="体验 DataEase 在线演示环境，快速了解拖拽式分析、图表制作、仪表板搭建、数据大屏与分享协作等核心能力。" />
+        <meta property="og:description" content="在线体验 DataEase 社区版和嵌入式版，查看版本功能对比和 X-Pack 增强功能演示。" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://dataease.cn/demo.html" />
-        <meta property="og:image" content="https://dataease.cn/images/demo/de-demo-1.jpg" />
-        <meta property="og:image:type" content="image/jpeg" />
-        <meta property="og:image:secure_url" content="https://dataease.cn/images/demo/de-demo-1.jpg" />
+        <meta property="og:image" content="https://dataease.cn/images/demo/de-demo-1.webp" />
+        <meta property="og:image:type" content="image/webp" />
+        <meta property="og:image:secure_url" content="https://dataease.cn/images/demo/de-demo-1.webp" />
         <meta property="og:image:alt" content="DataEase 在线体验环境" />
         <meta property="og:locale" content="zh_CN" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:url" content="https://dataease.cn/demo.html" />
         <meta name="twitter:title" content="DataEase 在线体验环境" />
-        <meta name="twitter:description" content="体验 DataEase 在线演示环境，快速了解拖拽式分析、图表制作、仪表板搭建、数据大屏与分享协作等核心能力。" />
-        <meta name="twitter:image" content="https://dataease.cn/images/demo/de-demo-1.jpg" />
+        <meta name="twitter:description" content="在线体验 DataEase 社区版和嵌入式版，查看版本功能对比和 X-Pack 增强功能演示。" />
+        <meta name="twitter:image" content="https://dataease.cn/images/demo/de-demo-1.webp" />
         <meta name="twitter:image:alt" content="DataEase 在线体验环境" />
         <script type="application/ld+json">
-            [
+            { "@context": "https://schema.org", "@graph": [
                 {
                     "@type": "Organization",
                     "@id": "https://fit2cloud.com/#organization",
@@ -68,13 +68,14 @@
                     "@id": "https://dataease.cn/demo.html#webpage",
                     "url": "https://dataease.cn/demo.html",
                     "name": "DataEase 在线体验环境",
-                    "description": "体验 DataEase 在线演示环境，快速了解拖拽式分析、图表制作、仪表板搭建、数据大屏与分享协作等核心能力。",
+                    "description": "在线体验 DataEase 社区版和嵌入式版，查看版本功能对比和 X-Pack 增强功能演示。",
                     "inLanguage": "zh-CN",
                     "isPartOf": { "@id": "https://dataease.cn/#website" },
+                    "about": { "@id": "https://dataease.cn/#product" },
                     "publisher": { "@id": "https://fit2cloud.com/#organization" },
                     "breadcrumb": { "@id": "https://dataease.cn/demo.html#breadcrumb" }
                 }
-            ]
+            ] }
         </script>
         <!-- SEO Enhancements End -->
         <!-- Google tag (gtag.js) -->
@@ -207,7 +208,7 @@
                             <div class="card blog rounded border-0 shadow">
                                 <a href="https://demo.dataease.cn" target="_blank" rel="noopener noreferrer">
                                     <div class="position-relative">
-                                        <img decoding="async" loading="eager" src="./images/demo/demo-dataeasev2.webp" class="card-img-top rounded-top" alt="DataEase Logo" />
+                                        <img decoding="async" loading="eager" src="./images/demo/demo-dataeasev2.webp" width="510" height="286" class="card-img-top rounded-top img-fluid" alt="DataEase 社区版演示界面" />
                                         <div class="overlay rounded-top bg-dark"></div>
                                     </div>
                                 </a>
@@ -220,7 +221,7 @@
                             <div class="card blog rounded border-0 shadow">
                                 <a href="https://embedded-bi.dataease.cn" target="_blank" rel="noopener noreferrer">
                                     <div class="position-relative">
-                                        <img decoding="async" loading="eager" src="./images/demo/demo-embedded-bi.webp" class="card-img-top rounded-top" alt="DataEase 演示界面预览" />
+                                        <img decoding="async" loading="eager" src="./images/demo/demo-embedded-bi.webp" width="510" height="286" class="card-img-top rounded-top img-fluid" alt="DataEase 嵌入式版演示界面" />
                                         <div class="overlay rounded-top bg-dark"></div>
                                     </div>
                                 </a>
@@ -1134,9 +1135,8 @@
         <a href="#" class="btn btn-icon btn-soft-primary back-to-top"><i data-feather="arrow-up" class="icons"></i></a>
 
         <script defer src="./js/jquery-3.5.1.min.js"></script>
-        <script defer src="./js/bootstrap.bundle.min.js"></script>
         <script defer src="./js/feather.min.js"></script>
-        <script defer src="./js/app.js"></script>
-        <script defer src="./js/mega-nav.js"></script>
+        <script defer src="./js/app.js?v=20261214"></script>
+        <script defer src="./js/mega-nav.js?v=20261214"></script>
     </body>
 </html>
