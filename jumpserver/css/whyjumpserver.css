@@ -267,7 +267,6 @@
 .wj-summary-card,
 .wj-cta-panel,
 .wj-table-card,
-.wj-legend,
 .wj-metric-card,
 .wj-cost-card {
     background: #ffffff;
@@ -451,51 +450,6 @@
     overflow: hidden;
 }
 
-.wj-feature-tabs {
-    gap: 0.75rem;
-}
-
-.wj-feature-tabs .nav-item {
-    margin: 0;
-}
-
-.wj-feature-tabs .nav-link {
-    background: #eef4f1;
-    border: 0;
-    border-radius: 14px;
-    color: #5a6c65;
-    font-weight: 500;
-    padding: 0.85rem 1.35rem;
-}
-
-.wj-feature-tabs .nav-link:hover,
-.wj-feature-tabs .nav-link:focus {
-    color: var(--wj-primary-dark);
-}
-
-.wj-feature-tabs .nav-link.active {
-    background: linear-gradient(135deg, var(--wj-primary) 0%, var(--wj-primary-dark) 100%);
-    box-shadow: 0 16px 34px rgba(47, 150, 98, 0.22);
-    color: #ffffff;
-}
-
-.wj-table-head {
-    align-items: center;
-    border-bottom: 1px solid var(--wj-border);
-    display: flex;
-    justify-content: space-between;
-    padding: 1.4rem 1.5rem;
-}
-
-.wj-table-head h4 {
-    margin: 0;
-}
-
-.wj-table-head span {
-    color: #70827b;
-    font-size: 0.92rem;
-}
-
 .wj-compare-table {
     margin: 0;
 }
@@ -508,73 +462,17 @@
     padding: 1rem 1.25rem;
 }
 
-.wj-compare-table td {
+.wj-compare-table td,
+.wj-compare-table tbody th {
     border-top: 1px solid rgba(23, 49, 40, 0.08);
     padding: 1rem 1.25rem;
-    vertical-align: top;
+    vertical-align: middle;
 }
 
-.wj-compare-table td:first-child {
-    min-width: 210px;
-}
-
-.wj-feature-name {
-    color: #162f27;
-    display: block;
-    font-weight: 500;
-    margin-bottom: 0.25rem;
-}
-
-.wj-feature-desc {
-    color: #70827b;
-    font-size: 0.9rem;
-    line-height: 1.6;
-}
-
-.wj-status {
-    border-radius: 999px;
-    display: inline-flex;
-    font-size: 0.84rem;
-    font-weight: 700;
-    line-height: 1;
-    padding: 0.5rem 0.8rem;
-}
-
-.wj-status--excellent {
-    background: rgba(64, 191, 128, 0.14);
-    color: #1b8e56;
-}
-
-.wj-status--good {
-    background: rgba(66, 133, 244, 0.14);
-    color: #2964b7;
-}
-
-.wj-status--limited {
-    background: rgba(244, 180, 0, 0.14);
-    color: #9b6d00;
-}
-
-.wj-status--none {
-    background: rgba(234, 67, 53, 0.14);
-    color: #b3392f;
-}
-
-.wj-legend {
-    margin-top: 2rem;
-    padding: 1rem 1.2rem;
-}
-
-.wj-legend-items {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-    justify-content: center;
-}
-
-.wj-legend-items .wj-status {
-    min-width: 90px;
-    justify-content: center;
+.whyjumpserver-page .wj-compare-table tbody th {
+    color: var(--de-ink, #172033) !important;
+    font-weight: 600;
+    white-space: nowrap;
 }
 
 .wj-deploy-card {
@@ -969,23 +867,9 @@
         grid-template-columns: 1fr;
     }
 
-    .wj-feature-tabs {
-        gap: 0.5rem;
-    }
-
-    .wj-feature-tabs .nav-link {
-        padding: 0.7rem 1rem;
-    }
-
     .wj-finding-header {
         align-items: flex-start;
         flex-direction: column;
-    }
-
-    .wj-table-head {
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 0.45rem;
     }
 
     .wj-hero-card .wj-float {
@@ -1014,16 +898,8 @@
 }
 
 .wj-compare-table td,
-.wj-compare-table th,
-.wj-table-head span,
-.wj-feature-desc {
+.wj-compare-table th {
     color: #2b3d34;
-}
-
-.wj-feature-name {
-    color: #10271f;
-    font-size: 0.98rem;
-    font-weight: 700;
 }
 
 .wj-cta-panel p {
@@ -1151,7 +1027,6 @@
 }
 
 .whyjumpserver-page .wj-overview-title,
-.whyjumpserver-page .wj-table-head h4,
 .whyjumpserver-page .wj-advantage-body h3,
 .whyjumpserver-page .wj-summary-card h4,
 .whyjumpserver-page .wj-cost-card h4 {
@@ -1162,8 +1037,7 @@
 .whyjumpserver-page .wj-overview-list li,
 .whyjumpserver-page .wj-advantage-list li,
 .whyjumpserver-page .wj-mini-list li,
-.whyjumpserver-page .wj-compare-table td,
-.whyjumpserver-page .wj-feature-desc {
+.whyjumpserver-page .wj-compare-table td {
     color: #33483e;
     font-weight: 500;
 }
@@ -1181,29 +1055,8 @@
     font-weight: 700;
 }
 
-.whyjumpserver-page .wj-feature-tabs .nav-link {
-    border: 1px solid rgba(43, 147, 124, 0.12);
-    border-radius: 8px;
-    color: #41584f;
-}
-
-.whyjumpserver-page .wj-feature-tabs .nav-link.active {
-    border-color: transparent;
-}
-
 .whyjumpserver-page .wj-table-card {
     overflow: hidden;
-}
-
-.whyjumpserver-page .wj-table-head {
-    background: linear-gradient(135deg, #e8f7f1 0%, #f7fbf9 100%);
-    border-bottom: 1px solid #d6e7e0;
-    padding: 1.45rem 1.6rem;
-}
-
-.whyjumpserver-page .wj-table-head span {
-    color: #52675e;
-    font-weight: 500;
 }
 
 .whyjumpserver-page .wj-compare-table thead th {
@@ -1217,11 +1070,11 @@
     border-top: 1px solid rgba(43, 147, 124, 0.12);
 }
 
-.whyjumpserver-page .wj-compare-table tbody tr:nth-child(even) td {
+.whyjumpserver-page .wj-compare-table tbody tr:nth-child(even) > * {
     background: #f7fbf9;
 }
 
-.whyjumpserver-page .wj-compare-table tbody tr:hover td {
+.whyjumpserver-page .wj-compare-table tbody tr:hover > * {
     background: #eef8f4;
 }
 
@@ -1294,8 +1147,6 @@
 .whyjumpserver-page li,
 .whyjumpserver-page td,
 .whyjumpserver-page th,
-.whyjumpserver-page .wj-feature-desc,
-.whyjumpserver-page .wj-table-head span,
 .whyjumpserver-page .wj-overview-list li,
 .whyjumpserver-page .wj-advantage-list li,
 .whyjumpserver-page .wj-mini-list li {
@@ -1312,7 +1163,6 @@
 .whyjumpserver-page h6,
 .whyjumpserver-page .section-title .title,
 .whyjumpserver-page .wj-overview-title,
-.whyjumpserver-page .wj-table-head h4,
 .whyjumpserver-page .wj-advantage-body h3,
 .whyjumpserver-page .wj-summary-card h4,
 .whyjumpserver-page .wj-cost-card h4 {
@@ -1343,7 +1193,6 @@
 .whyjumpserver-page .wj-cost-card,
 .whyjumpserver-page .wj-advantage-card,
 .whyjumpserver-page .wj-highlight-card,
-.whyjumpserver-page .wj-legend,
 .whyjumpserver-page .wj-metric-card {
     background: var(--de-card, #ffffff) !important;
     border: 1px solid var(--de-line, #dfe8f5) !important;
@@ -1374,11 +1223,6 @@
     color: var(--de-muted, #68788f) !important;
 }
 
-.whyjumpserver-page .wj-table-head {
-    background: linear-gradient(135deg, #f8fbff 0%, #eef6ff 100%) !important;
-    border-bottom: 1px solid var(--de-line, #dfe8f5);
-}
-
 .whyjumpserver-page .wj-compare-table thead th {
     background: #f8fbff !important;
     color: var(--de-ink, #172033) !important;
@@ -1393,22 +1237,8 @@
     font-weight: 500;
 }
 
-.whyjumpserver-page .wj-compare-table tbody tr:nth-child(even) td {
+.whyjumpserver-page .wj-compare-table tbody tr:nth-child(even) > * {
     background: #f8fbff;
-}
-
-.whyjumpserver-page .wj-feature-tabs .nav-link {
-    background: #f8fbff;
-    border: 1px solid var(--de-line, #dfe8f5);
-    border-radius: 8px;
-    color: var(--de-text, #34445c);
-    font-size: 15px;
-}
-
-.whyjumpserver-page .wj-feature-tabs .nav-link.active {
-    background: linear-gradient(135deg, var(--de-primary, #2b937c) 0%, var(--de-accent, #1fb993) 100%) !important;
-    border-color: var(--de-primary, #2b937c) !important;
-    color: #ffffff !important;
 }
 
 .whyjumpserver-page .wj-chip-list,
@@ -1440,9 +1270,25 @@
     .whyjumpserver-page p,
     .whyjumpserver-page li,
     .whyjumpserver-page td,
-    .whyjumpserver-page th,
-    .whyjumpserver-page .wj-feature-desc {
+    .whyjumpserver-page th {
         font-size: 15px;
+    }
+
+    .wj-compare-table {
+        table-layout: fixed;
+    }
+
+    .wj-compare-table thead th:first-child {
+        width: 76px;
+    }
+
+    .whyjumpserver-page .wj-compare-table thead th,
+    .whyjumpserver-page .wj-compare-table tbody th,
+    .whyjumpserver-page .wj-compare-table td {
+        padding: 12px 6px;
+        font-size: 14px;
+        line-height: 1.6;
+        overflow-wrap: anywhere;
     }
 }
 
@@ -1476,8 +1322,6 @@
 .whyjumpserver-page p,
 .whyjumpserver-page li,
 .whyjumpserver-page td,
-.whyjumpserver-page .wj-feature-desc,
-.whyjumpserver-page .wj-table-head span,
 .whyjumpserver-page .wj-overview-list li,
 .whyjumpserver-page .wj-advantage-list li,
 .whyjumpserver-page .wj-mini-list li {
@@ -1511,10 +1355,6 @@
 .whyjumpserver-page .wj-summary-card::before,
 .whyjumpserver-page .wj-cost-card::before {
     background: var(--js-card-stripe, linear-gradient(90deg, #2b937c 0%, #1fb993 100%)) !important;
-}
-
-.whyjumpserver-page .wj-table-head {
-    background: linear-gradient(135deg, #eef8f4 0%, #f8fbff 100%) !important;
 }
 
 .whyjumpserver-page .wj-compare-table td {

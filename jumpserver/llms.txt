@@ -6,11 +6,12 @@
 
 ## 产品与选型
 
-- [JumpServer 是什么](https://www.jumpserver.org/#overview) 可接入的资产类型和连接方式。
+- [JumpServer 是什么](https://www.jumpserver.org/#overview) SSH、RDP、VNC、数据库、Web 站点、Kubernetes、远程应用和虚拟应用的接入方式。
 - [堡垒机的 4A 管理](https://www.jumpserver.org/#audit) 身份验证、授权控制、账号管理和安全审计。
+- [AI 运维助手](https://www.jumpserver.org/#ai) 查询已授权资产的运行状态，分析进程和资源占用情况。
 - [社区版与企业版对比](https://www.jumpserver.org/features.html) 各项功能及企业版 X-Pack 标识。
 - [企业版](https://www.jumpserver.org/enterprise.html) 企业版型号、扩展能力和原厂支持。
-- [为什么选择 JumpServer](https://www.jumpserver.org/whyjumpserver.html) 与传统堡垒机在认证、审计和集成方面的对比。
+- [为什么选择 JumpServer](https://www.jumpserver.org/whyjumpserver.html) 产品概览、基础功能对比和选型时需要确认的接入条件。
 
 ## 下载、部署与更新
 
