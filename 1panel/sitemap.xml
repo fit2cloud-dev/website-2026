@@ -80,7 +80,7 @@
     <image:image>
       <image:loc>https://1panel.cn/images/overview-full.png</image:loc>
       <image:title>1Panel AI 一体机</image:title>
-      <image:caption>1Panel AI 一体机以超融合理念整合算力、模型与 AI 应用，覆盖 DeepSeek V4 Flash、Qwen3.8-27B、MiniMax H3 三大主流模型场景。</image:caption>
+      <image:caption>1Panel AI 一体机整合算力、模型服务和 AI 应用，提供基于 NVIDIA GB10 和 RTX Pro 5000 的 Qwen、DeepSeek、GLM 私有化部署方案。</image:caption>
     </image:image>
   </url>
   <url>
@@ -192,7 +192,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://1panel.cn/images/virtual-machine/overview.webp</image:loc>
-      <image:title>1Panel 企业版 KVM Web 虚拟机管理概览</image:title>
+      <image:title>1Panel KVM Web 虚拟机管理概览</image:title>
     </image:image>
   </url>
   <url>
@@ -203,73 +203,79 @@
   </url>
   <url>
     <loc>https://1panel.cn/blog.html</loc>
-    <lastmod>2026-08-26</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://1panel.cn/blog/2.html</loc>
-    <lastmod>2026-07-22</lastmod>
+    <lastmod>2026-09-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://1panel.cn/blog/3.html</loc>
-    <lastmod>2026-04-24</lastmod>
+    <lastmod>2026-08-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://1panel.cn/blog/4.html</loc>
-    <lastmod>2026-02-01</lastmod>
+    <lastmod>2026-06-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://1panel.cn/blog/5.html</loc>
-    <lastmod>2025-12-04</lastmod>
+    <lastmod>2026-03-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://1panel.cn/blog/6.html</loc>
-    <lastmod>2025-06-10</lastmod>
+    <lastmod>2025-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://1panel.cn/blog/7.html</loc>
-    <lastmod>2025-01-22</lastmod>
+    <lastmod>2025-08-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://1panel.cn/blog/8.html</loc>
-    <lastmod>2024-07-19</lastmod>
+    <lastmod>2025-03-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://1panel.cn/blog/9.html</loc>
-    <lastmod>2024-03-15</lastmod>
+    <lastmod>2024-08-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://1panel.cn/blog/10.html</loc>
-    <lastmod>2023-12-15</lastmod>
+    <lastmod>2024-05-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://1panel.cn/blog/11.html</loc>
-    <lastmod>2023-08-14</lastmod>
+    <lastmod>2024-01-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://1panel.cn/blog/12.html</loc>
-    <lastmod>2023-04-17</lastmod>
+    <lastmod>2023-10-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://1panel.cn/blog/13.html</loc>
+    <lastmod>2023-06-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -987,7 +993,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://1panel.cn/images/blog/v1-10-12/cover.png</image:loc>
+      <image:loc>https://1panel.cn/images/overview-full.png</image:loc>
       <image:title>新增ClamAV病毒扫描功能、支持Java和Go运行环境，1Panel开源面板v1.10.12版本发布</image:title>
     </image:image>
   </url>
@@ -1412,6 +1418,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://1panel.cn/blog/dual-gb10-deepseek-v4-flash-benchmark.html</loc>
+    <lastmod>2026-09-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://1panel.cn/images/blog/dual-gb10-deepseek-v4-flash-benchmark/cover.png</image:loc>
+      <image:title>算力与带宽的博弈：双GB10算力节点部署DeepSeek-V4-Flash实测</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://1panel.cn/blog/1panel-ai-gateway-community-launch.html</loc>
     <lastmod>2026-09-02</lastmod>
     <changefreq>monthly</changefreq>
@@ -1426,18 +1442,30 @@
     <lastmod>2026-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://1panel.cn/images/blog/1panel-ai-appliance-plan5-benchmark/cover.png</image:loc>
+      <image:title>1Panel AI一体机（方案五）模型实测对比：DeepSeek-V4-Flash vs. Qwen3.8-Flash-Next</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://1panel.cn/blog/1panel-ai-gateway-vs-litellm-new-api.html</loc>
     <lastmod>2026-09-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://1panel.cn/images/blog/1panel-ai-gateway-vs-litellm-new-api/cover.png</image:loc>
+      <image:title>三大AI 网关评测：LiteLLM、New API 与 1Panel AI 网关</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://1panel.cn/blog/workbuddy-qwen38-flash-next-local-deployment.html</loc>
     <lastmod>2026-09-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://1panel.cn/images/blog/workbuddy-qwen38-flash-next-local-deployment/cover.png</image:loc>
+      <image:title>告别积分焦虑！WorkBuddy+Qwen3.8-Flash-Next本地部署，实现AI办公自由</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://1panel.cn/blog/1panel-v2-3-0-release.html</loc>
