@@ -18,38 +18,82 @@
 !(function ($) {
     'use strict';
     // Menu
-    $('.navbar-toggle').on('click', function (event) {
-        $(this).toggleClass('open');
-        $('#navigation').slideToggle(400);
+    $('.navbar-toggle').filter('a').replaceWith(function () {
+        return $('<button type="button" class="navbar-toggle" aria-label="切换导航菜单" aria-controls="navigation" aria-expanded="false">').append($(this).contents());
+    });
+    var $toggle = $('.navbar-toggle');
+    var $navigation = $('#navigation');
+    var $submenus = $navigation.find('.has-submenu');
+
+    function setSubmenuOpen($item, open) {
+        $item.toggleClass('open', open);
+        $item.children('.submenu').toggleClass('open', open);
+        $item.children('a').attr('aria-expanded', String(open));
+    }
+
+    function setMenuOpen(open) {
+        $toggle.toggleClass('open', open).attr('aria-expanded', String(open));
+        $navigation.stop(true, true);
+        if (open) {
+            $navigation.slideDown(200);
+        } else {
+            setSubmenuOpen($submenus, false);
+            $navigation.slideUp(200);
+        }
+    }
+
+    $toggle.on('click', function () {
+        setMenuOpen(!$toggle.hasClass('open'));
+    });
+
+    $navigation.find('a[href$="#contact"], .menu-btn').on('click', function () {
+        if ($toggle.hasClass('open')) {
+            setMenuOpen(false);
+        }
     });
 
     $('.navigation-menu>li').slice(-1).addClass('last-elements');
 
-    $('.menu-arrow,.submenu-arrow').on('click', function (e) {
-        if ($(window).width() < 992) {
-            e.preventDefault();
-            $(this).parent('li').toggleClass('open').find('.submenu:first').toggleClass('open');
+    var $current = $navigation.find('a[aria-current="page"]');
+    if (!$current.length) {
+        $current = $navigation.find('a[href]').filter(function () {
+            return this.origin === location.origin && this.pathname === location.pathname && !this.hash;
+        });
+    }
+    $current.parentsUntil($navigation, 'li').addClass('active');
+
+    $submenus.children('a').attr({ role: 'button', 'aria-expanded': 'false' }).on('keydown', function (event) {
+        if (event.key === ' ') {
+            event.preventDefault();
+            this.click();
         }
     });
 
-    $('.navigation-menu a').each(function () {
-        if (this.href == window.location.href) {
-            $(this).parent().addClass('active');
-            $(this).parent().parent().parent().addClass('active');
-            $(this).parent().parent().parent().parent().parent().addClass('active');
+    $submenus.children('a, .menu-arrow').on('click', function (event) {
+        event.preventDefault();
+        if (window.innerWidth < 992 || !event.detail) {
+            var $item = $(this).parent();
+            setSubmenuOpen($item, !$item.hasClass('open'));
         }
     });
 
-    // Clickable Menu
-    $('.has-submenu a').click(function () {
-        if (window.innerWidth < 992) {
-            if ($(this).parent().hasClass('open')) {
-                $(this).siblings('.submenu').removeClass('open');
-                $(this).parent().removeClass('open');
-            } else {
-                $(this).siblings('.submenu').addClass('open');
-                $(this).parent().addClass('open');
-            }
+    $submenus.on('focusout', function (event) {
+        if (window.innerWidth >= 992 && !this.contains(event.relatedTarget)) {
+            setSubmenuOpen($(this), false);
+        }
+    });
+
+    $('#topnav').on('keydown', function (event) {
+        if (event.key !== 'Escape') {
+            return;
+        }
+        var $item = $(event.target).closest('.has-submenu.open');
+        if ($item.length) {
+            setSubmenuOpen($item, false);
+            $item.children('a').trigger('focus');
+        } else if ($toggle.hasClass('open')) {
+            setMenuOpen(false);
+            $toggle.trigger('focus');
         }
     });
 

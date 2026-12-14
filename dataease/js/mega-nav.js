@@ -17,70 +17,29 @@
             return;
         }
 
-        // 桌面端为下拉面板，小屏为全屏浮层，两者动画方式不同
-        function isDesktop() {
-            return window.matchMedia('(min-width: 980px)').matches;
-        }
-
-        function openNav() {
-            $nav.addClass('open');
-            $ctrl.attr('aria-expanded', 'true');
-            if (isDesktop()) {
+        function setOpen(open) {
+            $body.stop(true, true);
+            if (open) {
                 $body.slideDown('fast');
             } else {
-                $body.fadeIn('fast');
-            }
-        }
-
-        function closeNav() {
-            $nav.removeClass('open');
-            $ctrl.attr('aria-expanded', 'false');
-            if (isDesktop()) {
                 $body.slideUp('fast');
-            } else {
-                $body.fadeOut('fast');
             }
+            $nav.toggleClass('open', open);
+            $ctrl.attr('aria-expanded', String(open));
         }
 
+        $ctrl.attr({ 'aria-controls': $body.attr('id'), 'aria-expanded': 'false' });
         $ctrl.off('click.megaNav').on('click.megaNav', function (e) {
             e.preventDefault();
-            if ($nav.hasClass('open')) {
-                closeNav();
-            } else {
-                openNav();
-            }
+            setOpen(!$nav.hasClass('open'));
         });
-    }
 
-    // 点击面板外部收起
-    function outsideClose() {
-        if (window.__deMegaNavOutsideCloseBound) {
-            return;
-        }
-        window.__deMegaNavOutsideCloseBound = true;
-
-        document.addEventListener('click', function (event) {
-            var openNavs = document.querySelectorAll('.mega-nav-sandbox .mega-nav.open');
-            if (!openNavs.length) {
-                return;
-            }
-            for (var i = 0; i < openNavs.length; i++) {
-                var nav = openNavs[i];
-                if (!nav.contains(event.target)) {
-                    nav.classList.remove('open');
-                    var body = nav.querySelector('.mega-nav-body-ct');
-                    if (body) {
-                        body.style.display = 'none';
-                    }
-                    var ctrl = nav.querySelector('.mega-nav-ctrl');
-                    if (ctrl) {
-                        ctrl.setAttribute('aria-expanded', 'false');
-                    }
-                }
+        $(document).off('click.megaNav').on('click.megaNav', function (event) {
+            if ($nav.hasClass('open') && !$nav[0].contains(event.target)) {
+                setOpen(false);
             }
         });
     }
 
     $(megaNav);
-    outsideClose();
 })(jQuery);

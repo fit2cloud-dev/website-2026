@@ -8,7 +8,7 @@
         <meta name="theme-color" content="#0a7be0" />
         <meta name="format-detection" content="telephone=no" />
         <title>DataEase 专业版</title>
-        <meta name="description" content="了解 DataEase 专业版的功能增强、授权方式、部署模式与原厂支持服务，适合需要更强能力和商业支持的团队。" />
+        <meta name="description" content="DataEase 专业版包含 X-Pack 增强包和基础级原厂支持服务，支持单机或冷备部署。查看功能清单、授权方式和购买常见问题。" />
         <meta name="keywords" content="DataEase 专业版, BI 专业版, X-Pack 增强包, 数据可视化工具, 原厂支持, 商业 BI, 数据分析平台" />
         <meta name="email" content="dataease@fit2cloud.com" />
         <link rel="shortcut icon" href="./images/logo/favicon.ico" />
@@ -16,7 +16,8 @@
         <link rel="stylesheet" href="./css/mega.css" />
         <link href="./css/style.css" rel="stylesheet" type="text/css" id="theme-opt" />
         <link href="./css/colors/default.css" rel="stylesheet" id="color-opt" />
-        <link href="./css/index.css" rel="stylesheet" type="text/css" />
+        <link href="./css/index.css?v=20261214" rel="stylesheet" type="text/css" />
+        <link rel="preload" as="image" href="./images/banner/banner3.webp" type="image/webp" fetchpriority="high" />
         <!-- SEO Enhancements Start -->
         <meta name="author" content="FIT2CLOUD 飞致云" />
         <link rel="dns-prefetch" href="//www.googletagmanager.com" />
@@ -30,22 +31,22 @@
         <link rel="sitemap" type="application/xml" href="https://dataease.cn/sitemap.xml" />
         <meta property="og:site_name" content="DataEase" />
         <meta property="og:title" content="DataEase 专业版" />
-        <meta property="og:description" content="了解 DataEase 专业版的功能增强、授权方式、部署模式与原厂支持服务，适合需要更强能力和商业支持的团队。" />
+        <meta property="og:description" content="DataEase 专业版包含 X-Pack 增强包和基础级原厂支持服务，支持单机或冷备部署。查看功能清单、授权方式和购买常见问题。" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://dataease.cn/pro.html" />
-        <meta property="og:image" content="https://dataease.cn/images/request-demo.png" />
-        <meta property="og:image:type" content="image/png" />
-        <meta property="og:image:secure_url" content="https://dataease.cn/images/request-demo.png" />
-        <meta property="og:image:alt" content="DataEase 专业版功能与服务" />
+        <meta property="og:image" content="https://dataease.cn/images/screenshot/de-dashboard.webp" />
+        <meta property="og:image:type" content="image/webp" />
+        <meta property="og:image:secure_url" content="https://dataease.cn/images/screenshot/de-dashboard.webp" />
+        <meta property="og:image:alt" content="DataEase 仪表板界面" />
         <meta property="og:locale" content="zh_CN" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:url" content="https://dataease.cn/pro.html" />
         <meta name="twitter:title" content="DataEase 专业版" />
-        <meta name="twitter:description" content="了解 DataEase 专业版的功能增强、授权方式、部署模式与原厂支持服务，适合需要更强能力和商业支持的团队。" />
-        <meta name="twitter:image" content="https://dataease.cn/images/request-demo.png" />
-        <meta name="twitter:image:alt" content="DataEase 专业版功能与服务" />
+        <meta name="twitter:description" content="DataEase 专业版包含 X-Pack 增强包和基础级原厂支持服务，支持单机或冷备部署。查看功能清单、授权方式和购买常见问题。" />
+        <meta name="twitter:image" content="https://dataease.cn/images/screenshot/de-dashboard.webp" />
+        <meta name="twitter:image:alt" content="DataEase 仪表板界面" />
         <script type="application/ld+json">
-            [
+            { "@context": "https://schema.org", "@graph": [
                 {
                     "@type": "Organization",
                     "@id": "https://fit2cloud.com/#organization",
@@ -67,13 +68,14 @@
                     "@id": "https://dataease.cn/pro.html#webpage",
                     "url": "https://dataease.cn/pro.html",
                     "name": "DataEase 专业版",
-                    "description": "了解 DataEase 专业版的功能增强、授权方式、部署模式与原厂支持服务，适合需要更强能力和商业支持的团队。",
+                    "description": "DataEase 专业版包含 X-Pack 增强包和基础级原厂支持服务，支持单机或冷备部署。查看功能清单、授权方式和购买常见问题。",
                     "inLanguage": "zh-CN",
                     "isPartOf": { "@id": "https://dataease.cn/#website" },
+                    "about": { "@id": "https://dataease.cn/#product" },
                     "publisher": { "@id": "https://fit2cloud.com/#organization" },
                     "breadcrumb": { "@id": "https://dataease.cn/pro.html#breadcrumb" }
                 }
-            ]
+            ] }
         </script>
         <!-- SEO Enhancements End -->
         <!-- Google tag (gtag.js) -->
@@ -219,7 +221,7 @@
                                     </div>
                                 </div>
                                 <div class="col-lg-4 col-md-6 col-12 d-flex">
-                                    <h1 class="align-self-center mx-auto">+</h1>
+                                    <span class="de-offer-connector" aria-hidden="true">+</span>
                                 </div>
                                 <div class="col-lg-4 col-md-6 col-12 pt-2">
                                     <div class="card explore-feature border-0 rounded text-center bg-white">
@@ -784,9 +786,8 @@
         <a href="#" class="btn btn-icon btn-soft-primary back-to-top"><i data-feather="arrow-up" class="icons"></i></a>
 
         <script defer src="./js/jquery-3.5.1.min.js"></script>
-        <script defer src="./js/bootstrap.bundle.min.js"></script>
         <script defer src="./js/feather.min.js"></script>
-        <script defer src="./js/app.js"></script>
-        <script defer src="./js/mega-nav.js"></script>
+        <script defer src="./js/app.js?v=20261214"></script>
+        <script defer src="./js/mega-nav.js?v=20261214"></script>
     </body>
 </html>
