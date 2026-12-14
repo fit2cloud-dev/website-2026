@@ -37,22 +37,26 @@ var HashiMegaNav = function() {
   var $close = $('#mega-nav-close');
 
   function matchesBreakpoint() {
-    return window.matchMedia("(min-width: 980px)").matches;
+    return window.matchMedia("(min-width: 992px)").matches;
   }
 
   function openNav() {
+    $body.stop(true, true);
+    $arrow.attr('aria-expanded', 'true');
     if(matchesBreakpoint()) {
       $body.slideDown('fast');
-      $nav.addClass('open');
     } else {
       $body.fadeIn('fast');
     }
+    $nav.addClass('open');
   }
 
   function closeNav() {
+    $body.stop(true, true);
+    $arrow.attr('aria-expanded', 'false');
+    $nav.removeClass('open');
     if(matchesBreakpoint()) {
       $body.slideUp('fast');
-      $nav.removeClass('open');
     } else {
       $body.fadeOut('fast');
     }

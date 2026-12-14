@@ -28,9 +28,14 @@
     });
 
     // Menu
-    $('.navbar-toggle').on('click', function (event) {
-        $(this).toggleClass('open');
-        $('#navigation').slideToggle(400);
+    $('.navbar-toggle').on('click', function () {
+        var open = $(this).toggleClass('open').hasClass('open');
+        $(this).attr('aria-expanded', String(open));
+        $('#navigation').stop(true, true).slideToggle(200);
+    });
+
+    $('#navigation a[href^="#"]').on('click', function () {
+        $('.navbar-toggle.open').trigger('click');
     });
 
     $('.navigation-menu>li').slice(-1).addClass('last-elements');

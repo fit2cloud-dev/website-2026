@@ -12,6 +12,7 @@
     <meta name="email" content="support@fit2cloud.com" />
     <link rel="shortcut icon" href="./images/logo/favicon.ico" />
     <!-- 关键资源预加载与连接 -->
+    <link rel="preload" href="./images/banner/pam-banner.webp" as="image" fetchpriority="high" />
     <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
     <link rel="preconnect" href="https://www.google-analytics.com" crossorigin />
     <!-- Critical CSS（首屏必需，避免阻塞渲染） -->
@@ -1455,10 +1456,10 @@
           content="JumpServer 与 CyberArk、BeyondTrust、Teleport 的 PAM 对比分析，覆盖成本、部署周期、多云适配、UI 体验与合规审计，帮助企业评估哪款特权账号管理产品更适合当前业务。" />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://www.jumpserver.org/pam-comparison.html" />
-    <meta property="og:image" content="https://www.jumpserver.org/images/banner/pam-banner.png" />
+    <meta property="og:image" content="https://www.jumpserver.org/images/banner/pam-banner.webp" />
     <meta property="og:image:alt" content="JumpServer 与 CyberArk、BeyondTrust、Teleport 的 PAM 对比分析" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image:width" content="1920" />
+    <meta property="og:image:height" content="401" />
     <meta property="og:locale" content="zh_CN" />
     <meta property="article:published_time" content="2026-04-03T00:00:00+08:00" />
     <meta property="article:modified_time" content="2026-04-03T00:00:00+08:00" />
@@ -1472,10 +1473,10 @@
     <meta name="twitter:title" content="PAM 对比分析报告 | JumpServer" />
     <meta name="twitter:description"
           content="JumpServer 与 CyberArk、BeyondTrust、Teleport 的 PAM 对比分析，覆盖成本、部署周期、多云适配、UI 体验与合规审计。" />
-    <meta name="twitter:image" content="https://www.jumpserver.org/images/banner/pam-banner.png" />
+    <meta name="twitter:image" content="https://www.jumpserver.org/images/banner/pam-banner.webp" />
     <meta name="twitter:image:alt" content="JumpServer 与 CyberArk、BeyondTrust、Teleport 的 PAM 对比分析" />
     <script type="application/ld+json">
-            [
+            { "@context": "https://schema.org", "@graph": [
                 {
                     "@type": "Organization",
                     "@id": "https://fit2cloud.com/#organization",
@@ -1529,7 +1530,7 @@
                     },
                     "primaryImageOfPage": {
                         "@type": "ImageObject",
-                        "url": "https://www.jumpserver.org/images/banner/pam-banner.png"
+                        "url": "https://www.jumpserver.org/images/banner/pam-banner.webp"
                     },
                     "breadcrumb": {
                         "@id": "https://www.jumpserver.org/pam-comparison.html#breadcrumb"
@@ -1540,7 +1541,7 @@
                     "@id": "https://www.jumpserver.org/pam-comparison.html#article",
                     "headline": "PAM 对比分析报告 | JumpServer",
                     "description": "JumpServer 与 CyberArk、BeyondTrust、Teleport 的 PAM 对比分析，覆盖成本、部署周期、多云适配、UI 体验与合规审计，帮助企业评估哪款特权账号管理产品更适合当前业务。",
-                    "image": "https://www.jumpserver.org/images/banner/pam-banner.png",
+                    "image": "https://www.jumpserver.org/images/banner/pam-banner.webp",
                     "datePublished": "2026-04-03",
                     "dateModified": "2026-04-03",
                     "inLanguage": "zh-CN",
@@ -1619,7 +1620,7 @@
                         }
                     ]
                 }
-            ]
+            ] }
         </script>
     <!-- SEO Enhancements End -->
     <!-- Google tag (gtag.js) -->
@@ -2283,7 +2284,7 @@
                 <div class="row justify-content-center">
                     <div class="col-lg-12 text-center">
                         <div class="page-next-level">
-                            <h1 class="heading mb-4 text-white title-dark"><b>JumpServer PAM 特权账号管理</b></h1>
+                            <h2 class="heading mb-4 text-white title-dark"><b>JumpServer PAM 特权账号管理</b></h2>
                         </div>
                         <h6 class="text-light para-dark">
                             <span>集安全、易用、国际化于一体的堡垒机标杆</span>
@@ -2314,7 +2315,7 @@
                         <div class="text-center">
                             <div class="image position-relative d-inline-block">
                                 <img src="images/pam/icon2.svg" width="116" height="80" class="avatar avatar-medium"
-                                     alt="" />
+                                     alt="" decoding="async" loading="lazy" />
                             </div>
 
                             <div class="content mt-4 mb-2">
@@ -2330,7 +2331,7 @@
                         <div class="text-center">
                             <div class="image position-relative d-inline-block">
                                 <img src="images/pam/icon1.svg" width="116" height="80" class="avatar avatar-medium"
-                                     alt="" />
+                                     alt="" decoding="async" loading="lazy" />
                             </div>
 
                             <div class="content mt-4 mb-2">
@@ -2367,7 +2368,7 @@
 
                 <div class="row align-items-center">
                     <div class="col-lg-12 col-md-12 mr-5">
-                        <img src="images/pam/table1.svg" width="825" height="258" alt="" class="img-fluid" />
+                        <img src="images/pam/table1.svg" width="825" height="258" alt="PAM 与堡垒机在管理对象、功能重点和应用场景上的区别" class="img-fluid" decoding="async" loading="lazy" />
                     </div>
                 </div>
             </div>
@@ -2390,7 +2391,7 @@
 
                 <div class="row align-items-center">
                     <div class="col-lg-12 col-md-12 mr-5">
-                        <img src="images/pam/table2.svg" width="825" height="220" alt="" class="img-fluid" />
+                        <img src="images/pam/table2.svg" width="825" height="220" alt="独立部署 PAM 和堡垒机与 JumpServer 一体化方案的对比" class="img-fluid" decoding="async" loading="lazy" />
                     </div>
                 </div>
             </div>
@@ -2407,7 +2408,7 @@
                 </div>
                 <div class="row align-items-center">
                     <div class="col-lg-3 col-md-6 mr-4">
-                        <img src="images/pam/pam-icon1.svg" width="140" height="140" alt="" class="img-fluid" />
+                        <img src="images/pam/pam-icon1.svg" width="140" height="140" alt="" class="img-fluid" decoding="async" loading="lazy" />
                     </div>
 
                     <div class="col-lg-8 col-md-6 mt-4 mt-sm-0 pt-2 pt-sm-0">
@@ -2446,12 +2447,12 @@
                     </div>
 
                     <div class="col-lg-3 col-md-6 order-1 order-md-2">
-                        <img src="images/pam/pam-icon2.svg" width="140" height="140" alt="" />
+                        <img src="images/pam/pam-icon2.svg" width="140" height="140" alt="" decoding="async" loading="lazy" />
                     </div>
                 </div>
                 <div class="row align-items-center">
                     <div class="col-lg-3 col-md-6 mr-4">
-                        <img src="images/pam/pam-icon3.svg" width="140" height="140" alt="" class="img-fluid" />
+                        <img src="images/pam/pam-icon3.svg" width="140" height="140" alt="" class="img-fluid" decoding="async" loading="lazy" />
                     </div>
 
                     <div class="col-lg-8 col-md-6 mt-4 mt-sm-0 pt-2 pt-sm-0">
@@ -2490,12 +2491,12 @@
                     </div>
 
                     <div class="col-lg-3 col-md-6 order-1 order-md-2">
-                        <img src="images/pam/pam-icon4.svg" width="140" height="140" alt="" />
+                        <img src="images/pam/pam-icon4.svg" width="140" height="140" alt="" decoding="async" loading="lazy" />
                     </div>
                 </div>
                 <div class="row align-items-center">
                     <div class="col-lg-3 col-md-6 mr-4">
-                        <img src="images/pam/pam-icon5.svg" width="140" height="140" alt="" class="img-fluid" />
+                        <img src="images/pam/pam-icon5.svg" width="140" height="140" alt="" class="img-fluid" decoding="async" loading="lazy" />
                     </div>
 
                     <div class="col-lg-8 col-md-6 mt-4 mt-sm-0 pt-2 pt-sm-0">
@@ -2534,7 +2535,7 @@
                     </div>
 
                     <div class="col-lg-3 col-md-6 order-1 order-md-2">
-                        <img src="images/pam/pam-icon6.svg" width="140" height="140" alt="" />
+                        <img src="images/pam/pam-icon6.svg" width="140" height="140" alt="" decoding="async" loading="lazy" />
                     </div>
                 </div>
             </div>
@@ -2555,12 +2556,12 @@
                     <div class="col-lg-4 col-md-3 order-1 order-md-2 text-center mt-3">
                         <h4 class="page-title mb-0">技术交流群</h4>
                         <img src="https://download.jumpserver.org/images/wecom-group.jpeg" width="134" height="135"
-                             alt="JumpServer Logo" style="margin-top: 20px" decoding="async" />
+                             alt="JumpServer 技术交流群二维码" style="margin-top: 20px" decoding="async" loading="lazy" />
                     </div>
                     <div class="col-lg-4 col-md-3 order-1 order-md-2 text-center mt-3">
                         <h4 class="page-title mb-0">购买咨询</h4>
                         <img src="./images/wechat-customer.webp" width="134" height="135" alt="JumpServer 购买咨询二维码"
-                             style="margin-top: 20px" decoding="async" />
+                             style="margin-top: 20px" decoding="async" loading="lazy" />
                     </div>
                     <div class="col-lg-4 col-md-3 order-1 order-md-2">
                         <div class="title-heading ml-lg-4">
