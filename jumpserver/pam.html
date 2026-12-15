@@ -661,57 +661,165 @@
     </script>
     <style>
         .pam-feature-grid {
-            max-width: 1040px;
-            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 26px;
+            margin-top: 38px;
         }
 
         .pam-feature {
-            display: grid;
-            grid-template-columns: 140px minmax(0, 1fr);
-            align-items: center;
-            gap: 40px;
-            padding: 28px 0;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            padding: 30px 28px 30px;
+            background: #fff;
+            border: 1px solid #e3ecef;
+            border-radius: 16px;
+            box-shadow: 0 18px 44px rgba(23, 32, 51, 0.07);
+            overflow: hidden;
+            transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
         }
 
-        .pam-feature + .pam-feature {
-            border-top: 1px solid #e9eeed;
+        .pam-feature::before {
+            content: "";
+            position: absolute;
+            inset: 0 0 auto 0;
+            height: 4px;
+            background: linear-gradient(90deg, #2b937c, #5cc0a8);
+        }
+
+        .pam-feature:hover {
+            transform: translateY(-3px);
+            border-color: rgba(43, 147, 124, 0.32);
+            box-shadow: 0 26px 60px rgba(23, 32, 51, 0.11);
+        }
+
+        .pam-feature-num {
+            position: absolute;
+            top: 18px;
+            right: 24px;
+            color: rgba(43, 147, 124, 0.12) !important;
+            font-size: 46px;
+            font-weight: 800;
+            line-height: 1;
+            letter-spacing: -0.02em;
+            pointer-events: none;
+        }
+
+        .pam-feature-head {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .pam-feature-icon {
+            display: flex;
+            flex: 0 0 76px;
+            align-items: center;
+            justify-content: center;
+            width: 76px;
+            height: 76px;
+            border-radius: 16px;
+            background: #eef8f4;
         }
 
         .pam-feature-icon img {
             display: block;
-            width: 100%;
-            height: auto;
+            width: 64px;
+            height: 64px;
         }
 
-        .pam-feature-content {
-            min-width: 0;
-            overflow-wrap: anywhere;
+        .pam-feature-title {
+            margin: 0 !important;
+            padding-right: 44px;
+            color: #172033 !important;
+            font-size: 20px;
+            font-weight: 700;
+            line-height: 1.4;
         }
 
-        .pam-feature-content li {
+        .pam-feature-list {
+            display: grid;
+            gap: 12px;
+            margin-top: 20px;
+            padding-top: 18px;
+            border-top: 1px dashed #e3ecef;
+        }
+
+        .pam-feature-list li {
             position: relative;
-            padding-left: 24px;
+            margin: 0 !important;
+            padding-left: 22px;
+            color: #5c6b7a !important;
+            font-size: 14.5px;
+            line-height: 1.8;
         }
 
-        .pam-feature-content li > span:first-child {
+        .pam-feature-list li::before {
+            content: "";
             position: absolute;
             left: 0;
-            top: 0;
+            top: 9px;
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #2b937c;
         }
 
-        @media (max-width: 767.98px) {
-            .pam-feature {
-                grid-template-columns: 80px minmax(0, 1fr);
-                gap: 20px;
-                align-items: start;
-                padding: 24px 0;
+        .pam-feature-k {
+            color: #237a67 !important;
+            font-weight: 600;
+        }
+
+        @media (max-width: 1199.98px) {
+            .pam-feature-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 22px;
             }
         }
 
-        @media (max-width: 479.98px) {
+        @media (max-width: 767.98px) {
+            .pam-feature-grid {
+                grid-template-columns: 1fr;
+                gap: 18px;
+                margin-top: 26px;
+            }
+
             .pam-feature {
-                grid-template-columns: 56px minmax(0, 1fr);
-                gap: 16px;
+                padding: 24px 20px 26px;
+            }
+
+            .pam-feature-num {
+                top: 14px;
+                right: 18px;
+                font-size: 38px;
+            }
+
+            .pam-feature-icon {
+                flex-basis: 64px;
+                width: 64px;
+                height: 64px;
+                border-radius: 14px;
+            }
+
+            .pam-feature-icon img {
+                width: 54px;
+                height: 54px;
+            }
+
+            .pam-feature-title {
+                font-size: 18px;
+            }
+
+            .pam-feature-list {
+                margin-top: 16px;
+                padding-top: 14px;
+                gap: 10px;
+            }
+
+            .pam-feature-list li {
+                font-size: 14px;
+                line-height: 1.75;
             }
         }
     </style>
@@ -1006,143 +1114,95 @@
                 </div>
             </div>
         </section>
-
-        <section class="section">
+        <section class="section js-pam-features">
             <div class="container">
-                <div class="row justify-content-center mb-4">
+                <div class="row justify-content-center">
                     <div class="col-12 text-center">
                         <div class="section-title pb-2">
                             <h4 class="title mb-2">JumpServer PAM 核心功能</h4>
+                            <p class="text-muted">从账号发现、推送、备份、改密到风险检测与应用集成，覆盖特权账号的全生命周期管理</p>
                         </div>
                     </div>
                 </div>
                 <div class="pam-feature-grid">
-                    <div class="pam-feature">
-                        <div class="pam-feature-icon">
-                            <img src="images/pam/pam-icon1.svg" width="140" height="140" alt="" class="img-fluid" decoding="async" loading="lazy" />
-                        </div>
-                        <div class="pam-feature-content">
-                            <h4 class="title mb-2 text-primary">账号发现</h4>
-                            <div>
-                                <ul class="list-unstyled text-muted mb-0" style="line-height: 1.8">
-                                    <li class="mb-2">
-                                        <span class="text-primary mr-2"><i data-feather="chevrons-right"
-                                               class="fea icon-sm"></i></span>自动扫描：支持定时或周期性扫描方式，对服务器、网络设备、数据库等资产的账号进行深度发现；
-                                    </li>
-                                    <li>
-                                        <span class="text-primary mr-2"><i data-feather="chevrons-right"
-                                               class="fea icon-sm"></i></span>账号识别：按节点、指定资产快速定位未管理的高危账号。
-                                    </li>
-                                </ul>
+                    <article class="pam-feature">
+                        <span class="pam-feature-num">01</span>
+                        <div class="pam-feature-head">
+                            <div class="pam-feature-icon">
+                                <img src="images/pam/pam-icon1.svg" width="140" height="140" alt="账号发现功能图标" decoding="async" loading="lazy" />
                             </div>
+                            <h4 class="pam-feature-title">账号发现</h4>
                         </div>
-                    </div>
-                    <div class="pam-feature">
-                        <div class="pam-feature-icon">
-                            <img src="images/pam/pam-icon2.svg" width="140" height="140" alt="" class="img-fluid" decoding="async" loading="lazy" />
-                        </div>
-                        <div class="pam-feature-content">
-                            <h4 class="title mb-2 text-primary">账号推送</h4>
-                            <div>
-                                <ul class="list-unstyled text-muted mb-0" style="line-height: 1.8">
-                                    <li class="mb-2">
-                                        <span class="text-primary mr-2"><i data-feather="chevrons-right"
-                                               class="fea icon-sm"></i></span>
-                                        集中下发：将自定义设置的账号和密码一键推送至目标资产，无需手动登录资产进行创建；
-                                    </li>
-                                    <li>
-                                        <span class="text-primary mr-2"><i data-feather="chevrons-right"
-                                               class="fea icon-sm"></i></span>
-                                        密码策略：支持自定义复杂密码和密文类型。
-                                    </li>
-                                </ul>
+                        <ul class="pam-feature-list list-unstyled mb-0">
+                            <li><strong class="pam-feature-k">自动扫描：</strong>支持定时或周期性扫描方式，对服务器、网络设备、数据库等资产的账号进行深度发现；</li>
+                            <li><strong class="pam-feature-k">账号识别：</strong>按节点、指定资产快速定位未管理的高危账号。</li>
+                        </ul>
+                    </article>
+                    <article class="pam-feature">
+                        <span class="pam-feature-num">02</span>
+                        <div class="pam-feature-head">
+                            <div class="pam-feature-icon">
+                                <img src="images/pam/pam-icon2.svg" width="140" height="140" alt="账号推送功能图标" decoding="async" loading="lazy" />
                             </div>
+                            <h4 class="pam-feature-title">账号推送</h4>
                         </div>
-                    </div>
-                    <div class="pam-feature">
-                        <div class="pam-feature-icon">
-                            <img src="images/pam/pam-icon3.svg" width="140" height="140" alt="" class="img-fluid" decoding="async" loading="lazy" />
-                        </div>
-                        <div class="pam-feature-content">
-                            <h4 class="title mb-2 text-primary">账号备份</h4>
-                            <div>
-                                <ul class="list-unstyled text-muted mb-0" style="line-height: 1.8">
-                                    <li class="mb-2">
-                                        <span class="text-primary mr-2"><i data-feather="chevrons-right"
-                                               class="fea icon-sm"></i></span>密码备份：安全备份所有账号的最新口令至指定的邮箱或者服务器；
-                                    </li>
-                                    <li>
-                                        <span class="text-primary mr-2"><i data-feather="chevrons-right"
-                                               class="fea icon-sm"></i></span>双人密钥：只有经过双人密码组合后，才能解密备份文件，防止单人操作带来的风险。
-                                    </li>
-                                </ul>
+                        <ul class="pam-feature-list list-unstyled mb-0">
+                            <li><strong class="pam-feature-k">集中下发：</strong>将自定义设置的账号和密码一键推送至目标资产，无需手动登录资产进行创建；</li>
+                            <li><strong class="pam-feature-k">密码策略：</strong>支持自定义复杂密码和密文类型。</li>
+                        </ul>
+                    </article>
+                    <article class="pam-feature">
+                        <span class="pam-feature-num">03</span>
+                        <div class="pam-feature-head">
+                            <div class="pam-feature-icon">
+                                <img src="images/pam/pam-icon3.svg" width="140" height="140" alt="账号备份功能图标" decoding="async" loading="lazy" />
                             </div>
+                            <h4 class="pam-feature-title">账号备份</h4>
                         </div>
-                    </div>
-                    <div class="pam-feature">
-                        <div class="pam-feature-icon">
-                            <img src="images/pam/pam-icon4.svg" width="140" height="140" alt="" class="img-fluid" decoding="async" loading="lazy" />
-                        </div>
-                        <div class="pam-feature-content">
-                            <h4 class="title mb-2 text-primary">账号改密</h4>
-                            <div>
-                                <ul class="list-unstyled text-muted mb-0" style="line-height: 1.8">
-                                    <li class="mb-2">
-                                        <span class="text-primary mr-2"><i data-feather="chevrons-right"
-                                               class="fea icon-sm"></i></span>
-                                        一键改密：支持对指定账号、指定资产和节点进行批量改密；
-                                    </li>
-                                    <li>
-                                        <span class="text-primary mr-2"><i data-feather="chevrons-right"
-                                               class="fea icon-sm"></i></span>
-                                        密码规则：系统提供灵活的密码规则设置，确保生成的密码符合企业的安全策略。
-                                    </li>
-                                </ul>
+                        <ul class="pam-feature-list list-unstyled mb-0">
+                            <li><strong class="pam-feature-k">密码备份：</strong>安全备份所有账号的最新口令至指定的邮箱或者服务器；</li>
+                            <li><strong class="pam-feature-k">双人密钥：</strong>只有经过双人密码组合后，才能解密备份文件，防止单人操作带来的风险。</li>
+                        </ul>
+                    </article>
+                    <article class="pam-feature">
+                        <span class="pam-feature-num">04</span>
+                        <div class="pam-feature-head">
+                            <div class="pam-feature-icon">
+                                <img src="images/pam/pam-icon4.svg" width="140" height="140" alt="账号改密功能图标" decoding="async" loading="lazy" />
                             </div>
+                            <h4 class="pam-feature-title">账号改密</h4>
                         </div>
-                    </div>
-                    <div class="pam-feature">
-                        <div class="pam-feature-icon">
-                            <img src="images/pam/pam-icon5.svg" width="140" height="140" alt="" class="img-fluid" decoding="async" loading="lazy" />
-                        </div>
-                        <div class="pam-feature-content">
-                            <h4 class="title mb-2 text-primary">风险检测</h4>
-                            <div>
-                                <ul class="list-unstyled text-muted mb-0" style="line-height: 1.8">
-                                    <li class="mb-2">
-                                        <span class="text-primary mr-2"><i data-feather="chevrons-right"
-                                               class="fea icon-sm"></i></span>实时告警：自动扫描发现僵死账号、异常账号、弱密码账号等异常账号，及时发现潜在的安全风险；
-                                    </li>
-                                    <li>
-                                        <span class="text-primary mr-2"><i data-feather="chevrons-right"
-                                               class="fea icon-sm"></i></span>检测引擎：内置多个不同类型的检测引擎，定时或者周期性扫描账号风险。
-                                    </li>
-                                </ul>
+                        <ul class="pam-feature-list list-unstyled mb-0">
+                            <li><strong class="pam-feature-k">一键改密：</strong>支持对指定账号、指定资产和节点进行批量改密；</li>
+                            <li><strong class="pam-feature-k">密码规则：</strong>系统提供灵活的密码规则设置，确保生成的密码符合企业的安全策略。</li>
+                        </ul>
+                    </article>
+                    <article class="pam-feature">
+                        <span class="pam-feature-num">05</span>
+                        <div class="pam-feature-head">
+                            <div class="pam-feature-icon">
+                                <img src="images/pam/pam-icon5.svg" width="140" height="140" alt="风险检测功能图标" decoding="async" loading="lazy" />
                             </div>
+                            <h4 class="pam-feature-title">风险检测</h4>
                         </div>
-                    </div>
-                    <div class="pam-feature">
-                        <div class="pam-feature-icon">
-                            <img src="images/pam/pam-icon6.svg" width="140" height="140" alt="" class="img-fluid" decoding="async" loading="lazy" />
-                        </div>
-                        <div class="pam-feature-content">
-                            <h4 class="title mb-2 text-primary">应用集成</h4>
-                            <div>
-                                <ul class="list-unstyled text-muted mb-0" style="line-height: 1.8">
-                                    <li class="mb-2">
-                                        <span class="text-primary mr-2"><i data-feather="chevrons-right"
-                                               class="fea icon-sm"></i></span>
-                                        第三方系统集成：面向第三方系统（例如 CI/CD、监控、运维平台等）提供调用账号和口令 API，杜绝长期有效口令泄露风险；
-                                    </li>
-                                    <li>
-                                        <span class="text-primary mr-2"><i data-feather="chevrons-right"
-                                               class="fea icon-sm"></i></span>
-                                        多语言支持与示例代码：为了方便开发者和运维人员集成，JumpServer 提供了多种语言的集成示例代码，支持 Python、Go、Java 等主流编程语言。
-                                    </li>
-                                </ul>
+                        <ul class="pam-feature-list list-unstyled mb-0">
+                            <li><strong class="pam-feature-k">实时告警：</strong>自动扫描发现僵死账号、异常账号、弱密码账号等异常账号，及时发现潜在的安全风险；</li>
+                            <li><strong class="pam-feature-k">检测引擎：</strong>内置多个不同类型的检测引擎，定时或者周期性扫描账号风险。</li>
+                        </ul>
+                    </article>
+                    <article class="pam-feature">
+                        <span class="pam-feature-num">06</span>
+                        <div class="pam-feature-head">
+                            <div class="pam-feature-icon">
+                                <img src="images/pam/pam-icon6.svg" width="140" height="140" alt="应用集成功能图标" decoding="async" loading="lazy" />
                             </div>
+                            <h4 class="pam-feature-title">应用集成</h4>
                         </div>
-                    </div>
+                        <ul class="pam-feature-list list-unstyled mb-0">
+                            <li><strong class="pam-feature-k">第三方系统集成：</strong>面向第三方系统（例如 CI/CD、监控、运维平台等）提供调用账号和口令 API，杜绝长期有效口令泄露风险；</li>
+                            <li><strong class="pam-feature-k">多语言支持与示例代码：</strong>为了方便开发者和运维人员集成，JumpServer 提供了多种语言的集成示例代码，支持 Python、Go、Java 等主流编程语言。</li>
+                        </ul>
+                    </article>
                 </div>
             </div>
         </section>
