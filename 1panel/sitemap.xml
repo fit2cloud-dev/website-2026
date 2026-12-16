@@ -1567,4 +1567,14 @@
       <image:title>1Panel AI 一体机（方案一）实测报告：单台 GB10 部署 Qwen4-35B-A3B</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://1panel.cn/blog/1panel-ai-appliance-plan4-upgrade-benchmark.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://1panel.cn/images/blog/1panel-ai-appliance-plan4-upgrade-benchmark/cover.png</image:loc>
+      <image:title>1Panel AI 一体机（4×NVIDIA GB10 集群）方案升级：模型能力和推理速度双提升</image:title>
+    </image:image>
+  </url>
 </urlset>

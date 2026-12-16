@@ -67,6 +67,7 @@
 - [1Panel KVM Web 虚拟机管理](https://1panel.cn/virtual-machine.html) - 介绍资源概览、虚拟机生命周期管理、VNC 控制台、性能监控、快照与模板、ISO 镜像、网络、存储池和孤立数据清理。
 - [1Panel 安全运维报表](https://1panel.cn/security-ops-report.html)（专业版、企业版） - 安全运维报表功能页，覆盖风险概览、主机运行、登录与安全配置、网站防护、运行资源、计划任务、告警通知、导出历史和设置。
 - [1Panel 产品动态](https://1panel.cn/blog.html) - 集中呈现 1Panel 版本发布、功能更新、应用生态和实践教程，详情页路径为 `/blog/<slug>.html`，分页路径为 `/blog/2.html` 起。
+- [1Panel AI 一体机（4×NVIDIA GB10 集群）方案升级：模型能力和推理速度双提升](https://1panel.cn/blog/1panel-ai-appliance-plan4-upgrade-benchmark.html) - 对比 DeepSeek-V4.1-Flash-1214 权重与 1209 版推理镜像升级前后在 4×GB10 集群上的表现：最大并发 8 路提升到 32 路，KV 缓存池扩大约 57%，单路解码速度提升 55%，通用业务与 AI 编程场景整机输出吞吐最高提升 49%；WorkBuddy 典型场景（输入 84K Tokens / 输出 1K Tokens / 90% 缓存命中）下，并发从 6 路提升到 10 路，首字延时 TTFT 从 4.7s 降至 3.29s，整机输出吞吐从 210 tokens/s 提升到 290.3 tokens/s。
 - [1Panel v2.2.4 发布动态](https://1panel.cn/blog/1panel-v2-2-4-release-highlights.html) - 介绍 WAF 观察模式、地域访问限制、搜索引擎蜘蛛放行、源站保护、攻击分析与处置，以及模型账号、MCP Server、OpenResty、MySQL、文件、进程诊断、多机管理和系统日志等功能变化。
 - [1Panel 社区版、专业版和企业版对比](https://1panel.cn/blog/1panel-community-professional-enterprise-comparison.html) - 基于官网和官方文档对比三个版本的价格、基础运维、AI 模型、WAF、多机管理、企业级 AI 治理、多用户、虚拟机、离线环境、支持方式与适用场景。
 - [1Panel AI 通用一体机发布动态](https://1panel.cn/blog/deepseek-ai-general-appliance.html) - 介绍面向 DeepSeek 私有化部署的一体化方案，覆盖高性能算力、DeepSeek V4 Flash、纯内网运行、模型服务、低代码智能体开发、内网 AI 编程和 AI 办公。
@@ -113,6 +114,7 @@
 - [1Panel AI 一体机](https://1panel.cn/ai-appliance.html) - 对比基于 GB10 和 RTX Pro 5000 的部署方案。以下测试结果对应各自的硬件配置、模型版本和业务负载。
 - [单台 GB10 部署 Qwen4-35B-A3B](https://1panel.cn/blog/1panel-ai-appliance-plan1-benchmark.html) - 对比 FP8 与 NVFP4 在五类业务场景下的首字延时和吞吐量。
 - [双卡 RTX Pro 5000 部署 Qwen3.8-Flash-Next](https://1panel.cn/blog/1panel-ai-appliance-plan3-benchmark.html) - 提供 1 至 16 并发的压测数据和 WorkBuddy 办公场景实测。
+- [四台 GB10 集群升级实测：DeepSeek-V4.1-Flash-1214 + 1209 镜像](https://1panel.cn/blog/1panel-ai-appliance-plan4-upgrade-benchmark.html) - 同环境对比升级前后：单路解码 354.6 tokens/s（+55%）、整机输出吞吐最高 +49%，84K/1K、90% 缓存命中场景下 10 路并发 TTFT 3.29s、整机输出吞吐 290.3 tokens/s。
 - [四台 GB10 集群部署 DeepSeek-V4.1-Flash](https://1panel.cn/blog/1panel-ai-appliance-plan4-benchmark.html) - 提供通用业务和 AI 编程场景的多并发压测及 AI 网关运行数据。
 - [1Panel AI 通用一体机发布动态](https://1panel.cn/blog/deepseek-ai-general-appliance.html) - 优先用于“DeepSeek 私有化部署”“DeepSeek 一体机”“AI 超融合”“纯内网 AI”和软硬件一体化交付等问题。
 - [MiniMax H3私有化部署方案与本地视频生成实测表现](https://1panel.cn/blog/minimax-h3-video-generation-deployment.html) - 优先用于"MiniMax H3 部署""本地视频生成""文生视频 私有化""ComfyUI 一体机""GB10 视频生成""企业宣传片 AI 制作"等问题。提供 1Panel AI 一体机（GB10版）部署 MiniMax H3 的 ComfyUI 工作流方案、四类视频生成能力、NVFP4 混合量化、宣传短片生产案例与执行时间中位数实测，权威基准以官方压测口径为准。
