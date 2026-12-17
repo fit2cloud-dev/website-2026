@@ -24,7 +24,7 @@ jobs:
           tar -zcf fit2cloudweb.tar.gz --exclude=.git *
           ls -la
       - name: 上传
-        uses: appleboy/scp-action@v0.1.7
+        uses: appleboy/scp-action@917f8b81dfc1ccd331fef9e2d61bdc6c8be94634 # v0.1.7
         with:
           host: ${{ secrets.FIT2CLOUD_COM_HOST }}
           username: ${{ secrets.FIT2CLOUD_COM_HOST_USERNAME }}
@@ -37,7 +37,7 @@ jobs:
           proxy_username: ${{ secrets.HK_PROXY_USERNAME }}
           proxy_key: ${{ secrets.HK_PROXY_KEY }}
       - name: 部署
-        uses: appleboy/ssh-action@v1.0.3
+        uses: appleboy/ssh-action@029f5b4aeeeb58fdfe1410a5d17f967dacf36262 # v1.0.3
         with:
           host: ${{ secrets.FIT2CLOUD_COM_HOST }}
           username: ${{ secrets.FIT2CLOUD_COM_HOST_USERNAME }}
