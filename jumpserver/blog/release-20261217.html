@@ -279,9 +279,9 @@
                     <p>■ <strong>社区版：</strong>Chen（数据库工作台）、Kael（AI助手）、Lion（Web图形代理）合并内置至KoKo容器进行统一托管，新部署不再拉起对应的独立容器；</p>
                     <p>■ <strong>企业版：</strong>Magnus（数据库代理）、NEC（VNC代理）合并至Razor镜像，由Razor组件统一承接RDP、数据库代理和VNC接入服务。</p>
                     <p>旧版本JumpServer在升级时，安装脚本会自动停止旧的独立容器并关闭自启动，历史数据会完整保留，无需手动迁移。需要注意的是，外部监控、备份脚本和Nginx反向代理环境需要关注容器名的变更，Chen组件的访问路径调整为/koko/chen。</p>
-                    <p><img src="../images/blog/release-20261217/container-compare.webp" width="720" height="960" alt="图1 JumpServer企业版单机部署后的容器数量对比" loading="lazy" / decoding="async"/></p>
-                    <p>注：相比JumpServer v5.2.1版本，JumpServer v5.3.0版本的容器数量从13个下降至10个。</p>
-                    <p class="de-article-figcaption">▲图1 JumpServer企业版单机部署后的容器数量对比</p>
+                    <p><img src="../images/blog/release-20261217/container-compare.webp" width="1536" height="1024" alt="图1 JumpServer单机部署容器数量对比（企业版与社区版）" loading="lazy" / decoding="async"/></p>
+                    <p>注：相比JumpServer v5.2.1版本，JumpServer v5.3.0版本企业版单机部署的容器数量从12个下降至7个，社区版从9个下降至6个。</p>
+                    <p class="de-article-figcaption">▲图1 JumpServer单机部署容器数量对比（企业版与社区版）</p>
                     <h3><strong>2. 支持MCP接入</strong></h3>
                     <p>JumpServer v5.3.0版本正式开放MCP（Model Context Protocol，模型上下文协议）接入能力，WorkBuddy等AI工具可以通过OAuth授权完成运维操作，解决了AI工具接入生产环境不能直接交付账号密码、操作无审计追溯的痛点。</p>
                     <p>管理员在JumpServer的系统设置中开启MCP服务后，用户可以在个人中心通过OAuth授权绑定WorkBuddy等兼容MCP的AI客户端，然后就可以在不暴露资产明文密码的前提下执行以下高频运维操作：</p>
