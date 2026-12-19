@@ -123,7 +123,6 @@
     mobileMenu.innerHTML = '<div class="flex flex-col space-y-4">' +
       '<a href="/" class="text-gray-700 hover:text-primary transition-colors">首页</a>' +
       '<a href="/price" class="text-gray-700 hover:text-primary transition-colors">价格</a>' +
-      '<a href="/appliance" class="text-gray-700 hover:text-primary transition-colors">一体机</a>' +
       '<a href="https://apps.fit2cloud.com/maxkb" target="_blank" rel="noopener noreferrer" class="text-gray-700 hover:text-primary transition-colors">工具市场</a>' +
       '<div><div class="text-gray-700 font-medium mb-2">帮助与支持</div><div class="pl-4 space-y-2" data-static-mobile-support></div></div>' +
       '<a href="https://space.bilibili.com/1538710292/lists/5307430" target="_blank" rel="noopener noreferrer" class="text-gray-700 hover:text-primary transition-colors">成功案例</a>' +

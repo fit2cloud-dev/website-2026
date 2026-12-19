@@ -606,7 +606,14 @@ body {
     }
 
     .f2c-news-bar__desc {
+        flex-direction: column;
+        align-items: flex-start;
+        row-gap: 2px;
         font-size: 13.5px;
+    }
+
+    .f2c-news-bar__desc > span + span::before {
+        content: none;
     }
 
     .f2c-news-bar__cta {
