@@ -1444,7 +1444,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://1panel.cn/images/blog/1panel-ai-appliance-plan5-benchmark/cover.png</image:loc>
-      <image:title>1Panel AI一体机（方案五）模型实测对比：DeepSeek-V4-Flash vs. Qwen3.8-Flash-Next</image:title>
+      <image:title>1Panel AI一体机（四卡工作站方案）模型实测对比：DeepSeek-V4-Flash vs. Qwen3.8-Flash-Next</image:title>
     </image:image>
   </url>
   <url>
@@ -1484,7 +1484,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://1panel.cn/images/blog/1panel-ai-appliance-plan3-benchmark/cover.png</image:loc>
-      <image:title>1Panel AI一体机（方案三）实测报告：双卡RTX Pro 5000部署Qwen3.8-Flash-Next</image:title>
+      <image:title>1Panel AI一体机（双卡工作站方案）实测报告：双卡RTX Pro 5000部署Qwen3.8-Flash-Next</image:title>
     </image:image>
   </url>
   <url>
@@ -1514,7 +1514,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://1panel.cn/images/blog/1panel-ai-appliance-plan6-benchmark/cover.png</image:loc>
-      <image:title>1Panel AI 一体机（方案六）实测报告：8 卡部署 DeepSeek-V4.1-Flash</image:title>
+      <image:title>1Panel AI 一体机（八卡服务器方案）实测报告：8 卡部署 DeepSeek-V4.1-Flash</image:title>
     </image:image>
   </url>
   <url>
@@ -1554,7 +1554,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://1panel.cn/images/blog/1panel-ai-appliance-plan4-benchmark/cover.png</image:loc>
-      <image:title>1Panel AI 一体机（方案四）实测报告：4 台 GB10 集群部署 DeepSeek-V4.1-Flash</image:title>
+      <image:title>1Panel AI 一体机（四 GB10 集群方案）实测报告：4 台 GB10 集群部署 DeepSeek-V4.1-Flash</image:title>
     </image:image>
   </url>
   <url>
@@ -1564,7 +1564,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://1panel.cn/images/blog/1panel-ai-appliance-plan1-benchmark/cover.png</image:loc>
-      <image:title>1Panel AI 一体机（方案一）实测报告：单台 GB10 部署 Qwen4-35B-A3B</image:title>
+      <image:title>1Panel AI 一体机（单 GB10 方案）实测报告：单台 GB10 部署 Qwen4-35B-A3B</image:title>
     </image:image>
   </url>
   <url>
@@ -1574,7 +1574,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://1panel.cn/images/blog/1panel-ai-appliance-plan4-upgrade-benchmark/cover.png</image:loc>
-      <image:title>1Panel AI 一体机（4×NVIDIA GB10 集群）方案升级：模型能力和推理速度双提升</image:title>
+      <image:title>1Panel AI 一体机（四 GB10 集群方案）升级实测：模型能力和推理速度双提升</image:title>
     </image:image>
   </url>
 </urlset>
