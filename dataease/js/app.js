@@ -17,6 +17,11 @@
 
 !(function ($) {
     'use strict';
+    const copyrightYear = document.querySelector('[data-copyright-year]');
+    if (copyrightYear) {
+        copyrightYear.textContent = '-' + new Date().getFullYear();
+    }
+
     // Menu
     $('.navbar-toggle').filter('a').replaceWith(function () {
         return $('<button type="button" class="navbar-toggle" aria-label="切换导航菜单" aria-controls="navigation" aria-expanded="false">').append($(this).contents());
