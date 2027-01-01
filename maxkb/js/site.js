@@ -1,5 +1,9 @@
 (function () {
   'use strict';
+  const copyrightYear = document.querySelector('[data-copyright-year]');
+  if (copyrightYear) {
+    copyrightYear.textContent = '-' + new Date().getFullYear();
+  }
 
   var openMenus = [];
   var menuIcons = {

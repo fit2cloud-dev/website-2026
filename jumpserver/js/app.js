@@ -18,6 +18,11 @@
 
 !(function ($) {
     'use strict';
+    const copyrightYear = document.querySelector('[data-copyright-year]');
+    if (copyrightYear) {
+        copyrightYear.textContent = '-' + new Date().getFullYear();
+    }
+
     // Loader
     $(window).on('load', function () {
         $('#status').fadeOut();

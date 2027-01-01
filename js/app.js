@@ -1,4 +1,9 @@
 (function () {
+    const copyrightYear = document.querySelector('[data-copyright-year]');
+    if (copyrightYear) {
+        copyrightYear.textContent = '-' + new Date().getFullYear();
+    }
+
     // 二级导航
     const submenuLinks = document.querySelectorAll('.has-submenu a');
 
